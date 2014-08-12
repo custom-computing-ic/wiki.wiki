@@ -8,8 +8,3 @@ This wiki is a good place to start for all users in the CC group. You can find o
 4. Much more...
 
 __Get started from the sidebar on the right!!!__
-
-
-
- 
-
