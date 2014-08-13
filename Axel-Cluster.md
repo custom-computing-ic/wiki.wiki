@@ -5,24 +5,6 @@ Use Axel to run applications that require serious resources (e.g. FPGA
 compilation jobs) or dedicated hardware resources that are not
 available on your machine (e.g. FPGAs, GPUs, multiple CPUs).
 
-## Hardware
-| __Node__    | __CPU__                                      | __RAM__                    | __HDD__      | __GPU__         | __FPGA__                    |
-|-------------|----------------------------------------------|----------------------------|--------------|-----------------|-----------------------------|
-| cccad1      | Dual Xeon X5650 (6-core per CPU) @ 2.67GHz   | 120GB DDR3 @ 1333MHz (ECC) | 1.1TB LVM    | N/A             | N/A                         |
-| cccad2      | Dual Xeon X5650 (6-core per CPU) @ 2.67GHz   | 96GB DDR3 @ 1333MHz (ECC)  | 1.6TB RAID10 | N/A             | N/A                         |
-| cccad3      | Dual Xeon E5-2650 (8-core per CPU) @ 2.00GHz | 256GB DDR3 @ 1600MHz (ECC) | 2.7TB RAID6  | N/A             | N/A                         |
-| axel01~02   | Dual Xeon E5420 (4-core per CPU) @ 2.50GHz   | 16GB DDR2 @ 1066MHz        | 250GB        | GeForce GTX 480 | 6X Alpha-Data ADM-XRC-5T2   |
-| axel04      | i7 950 (4-core) @ 3.07GHz                    | 12GB DDR3 @ 1600MHz        | 1TB          | Tesla C2070     | N/A                         |
-| axel06      | i7 950 (4-Core) @ 3.07GHz                    | 12GB DDR3 @ 1600MHz        | 1TB          | GeForce GTX 580 | N/A                         |
-| axel07      | i7 950 (4-core) @ 3.07GHz                    | 24GB DDR3 @ 1600MHz        | 1TB          | GeForce GTX 580 | N/A                         |
-| maxnode1    | Dual Xeon X5650 (6-core per CPU) @ 2.67GHz   | 48GB DDR3 @ 1600MHz (ECC)  | 1TB LVM      | N/A             | 4X MAX3, MaxelerOS 2012.1   |
-| maxnode2    | Dual Xeon X5650 (6-core per CPU) @ 2.67GHz   | 48GB DDR3 @ 1600MHz (ECC)  | 1TB LVM      | N/A             | 4X MAX3, MaxelerOS 2013.2.2 |
-| maxstation1 | i7 870 (4-core) @ 2.93GHz                    | 16GB DDR3 @ 1600MHz        | 500GB LVM    | N/A             | MAX3, MaxelerOS 2012.2      |
-| maxstation2 | i7 870 (4-core) @ 2.93GHz                    | 16GB DDR3 @ 1600MHz        | 500GB LVM    | N/A             | MAX3, MaxelerOS 2013.2.2    |
-| maia01      | Dual Xeon E5-2640 (6-core per CPU) @ 2.50GHz | 64GB DDR3 @ 1333MHz (ECC)  | 1TB RAID 1   | N/A             | 6X MAX4, MaxelerOS 2013.2.2 |
-| pictor      | i7 950 (4-core) @ 3.07GHz                    | 12GB DDR3 @ 1600MHz        | 1TB          | GeForce GTX 580 | 4X Alpha-Data ADM-XRC-6T1   |
-
-All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
 
 ## Access Policy
 Most of our resources are accessible to everyone working with the group but a few are reserved for PhD students and staff.
