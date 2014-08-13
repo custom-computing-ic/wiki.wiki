@@ -1,4 +1,3 @@
-## Access Policy
 Most of our resources are accessible to everyone working with the group but a few are reserved for PhD students and staff.
 
 
