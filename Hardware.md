@@ -17,3 +17,6 @@ The following hardware is available on our Axel Cluster.
 | maxstation2 | i7 870 (4-core) @ 2.93GHz                    , 16GB DDR3 @ 1600MHz      , 500GB LVM ,              , MAX3                  |
 | maia01      | Dual E5-2640 (6-core  CPU) @ 2.50GHz , 64GB DDR3 @ 1333MHz (ECC), 1TB RAID 1,              , 6X MAX4                       |
 | pictor      | i7 950 (4-core) @ 3.07GHz                    , 12GB DDR3 @ 1600MHz      , 1TB       ,   GTX 580, 4X Alpha-Data ADM-XRC-6T1 |
+
+
+All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
