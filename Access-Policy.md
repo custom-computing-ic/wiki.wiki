@@ -11,7 +11,7 @@ Most of our resources are accessible to everyone working with the group but a fe
 | maia01                   | all     | test Maxeler Maia designs                    |
 | axel0*                   | all     | test GPU designs                             |
 | maxstation1, maxstation2 | all     | develop and test Maxeler designs             |
-| pictor                   | all     | in WPL for demos and Xilinx Virtex-6 designs |
+| pictor                   | all     | demos and Xilinx Virtex-6 designs |
 
 __Important__
 
