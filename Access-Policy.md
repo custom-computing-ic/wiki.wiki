@@ -2,16 +2,16 @@
 Most of our resources are accessible to everyone working with the group but a few are reserved for PhD students and staff.
 
 
-| __Node__                 | __Policy__        | __Usage__                                    |
+| __Node__                 | __Access__        | __Usage__                                    |
 |--------------------------|-------------------|----------------------------------------------|
 |                          |                   |                                              |
-| cccad1                   | for everybody     | multi-threaded jobs                          |
-| cccad2, cccad3           | for PhDs or staff | multi-threaded jobs                          |
-| maxnode1~2               | for everybody     | test Maxeler Vectis designs                  |
-| maia01                   | for everybody     | test Maxeler Maia designs                    |
-| axel0*                   | for everybody     | test GPU designs                             |
-| maxstation1, maxstation2 | for everybody     | develop and test Maxeler designs             |
-| pictor                   | for everybody     | in WPL for demos and Xilinx Virtex-6 designs |
+| cccad1                   | all     | multi-threaded jobs                          |
+| cccad2, cccad3           | PhDs & staff | multi-threaded jobs                          |
+| maxnode1~2               | all     | test Maxeler Vectis designs                  |
+| maia01                   | all     | test Maxeler Maia designs                    |
+| axel0*                   | all     | test GPU designs                             |
+| maxstation1, maxstation2 | all     | develop and test Maxeler designs             |
+| pictor                   | all     | in WPL for demos and Xilinx Virtex-6 designs |
 
 __Important__
 
