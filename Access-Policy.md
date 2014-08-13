@@ -19,3 +19,4 @@ __Important__
 
 2. Don't use cccad2-3 if you are not a PhD student or staff at _Imperial College London_
 
+_We reserve the right to kill any jobs which do not respect these rules._
