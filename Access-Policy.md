@@ -1,5 +1,5 @@
 ## Access Policy
-Most of our resources are accessible to everyone working with the group but a few are reserved for PhD students and staff.
+Most of our resources are accessible to everyone working with the group but a few are reserved for PhD students and staff. Please observe these carefully, we reserve the right to kill any jobs which do not respect these rules.
 
 
 | __Node__                 | __Policy__        | __Usage__                                    |
