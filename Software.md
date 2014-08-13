@@ -30,7 +30,7 @@ The following MaxelerOS versions are available:
 
 
 | Node          | MaxelerOS |
-|---------------+-----------|
+|---------------|-----------|
 | maxnode01     |    2012.1 |
 | maxnode02     |  2013.2.2 |
 | maxstation1-2 |  2013.2.2 |
