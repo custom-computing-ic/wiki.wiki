@@ -4,5 +4,7 @@
   2. [[Connecting]]
   3. [[Testing]]
 * [[Axel Cluster]]
+  1. [[Hardware]]
+  2. [[Access Policy]]
 * [[Maxeler Tools]]
 * [[FAQ]]
