@@ -1,8 +1,9 @@
 * [[Home]]
 * New Users
-  1. [[Setup]]
-  2. [[Connecting]]
-  3. [[Testing]]
+  1. [[Services available]]
+  2. [[Setup]]
+  3. [[Connecting]]
+  4. [[Testing]]
 * [[Axel Cluster]]
   1. [[Access Policy]]
   2. [[Hardware]]
