@@ -8,7 +8,7 @@ All nodes run 64-bit operating systems:
 | maxnode1 | Centos 5.5 | 2012.1 |
 | maxnode2 | Centos 6.3 | 2013.2.2 |
 | cccad1 - 3   | Centos 6.3 | N/A |
-| maia01 | Centos 6.4 | 2013.2 |
+| maia01 | Centos 6.4 | 2014.1 |
 
 The following software is installed in /vol/cc/opt :
 
