@@ -27,7 +27,7 @@ nvidia-smi -a
 ```
 
 
-## Additionally installed on cccad3
+### Additionally installed on cccad3
 
 1. Boost 1.57.0 (/opt/boost/boost-1.57.0/)
 2. gcc 4.9.2 (/opt/gcc-4.9.2/)
