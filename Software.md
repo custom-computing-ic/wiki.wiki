@@ -25,3 +25,14 @@ A simple way to check the GPU status is to use the NVIDIA system management inte
 ```
 nvidia-smi -a
 ```
+
+
+## Additionally installed on cccad3
+
+1. Boost 1.57.0 (/opt/boost/boost-1.57.0/)
+2. gcc 4.9.2 (/opt/gcc-4.9.2/)
+3. igraph 0.7.1 (/opt/igraph-0.7.1/)
+4. Python 2.7.3 (/opt/Python-2.7.3/)
+5. oprofile 1.0.0 (/usr/local/bin/op*)
+
+
