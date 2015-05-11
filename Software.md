@@ -35,5 +35,5 @@ nvidia-smi -a
 4. Python 2.7.3 (/opt/Python-2.7.3/)
 5. oprofile 1.0.0 (/usr/local/bin/op*)
 6. cmake 3.2.2 (/opt/cmake/bin/cmake)
-
+7. clang built from sources on 11.04.2015 (/opt/clang/) - this includes static analyzer tool
 
