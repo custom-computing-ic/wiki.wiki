@@ -34,5 +34,6 @@ nvidia-smi -a
 3. igraph 0.7.1 (/opt/igraph-0.7.1/)
 4. Python 2.7.3 (/opt/Python-2.7.3/)
 5. oprofile 1.0.0 (/usr/local/bin/op*)
+6. cmake 3.2.2 (/opt/cmake/bin/cmake)
 
 
