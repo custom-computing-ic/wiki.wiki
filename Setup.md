@@ -30,8 +30,8 @@ source /vol/cc/opt/maxeler/maxcompiler-2013.2.2/settings.csh
 # Xilinx ISE
 source /vol/cc/opt/Xilinx/13.3/ISE_DS/settings64.csh
 # Altera Quartus
-setenv QUARTUS_ROOTDIR "/vol/cc/opt/altera/13.0/quartus"
-setenv PATH ${PATH}:/vol/cc/opt/altera/13.0/quartus/bin
+setenv QUARTUS_ROOTDIR "/vol/cc/opt/altera/13.1/quartus"
+setenv PATH ${PATH}:/vol/cc/opt/altera/13.1/quartus/bin
 # Matlab
 setenv PATH ${PATH}:/vol/cc/opt/MATLAB/R2012b/bin
 setenv LD_LIBRARY_PATH "/vol/cc/opt/MATLAB/R2012b/bin":${LD_LIBRARY_PATH}
