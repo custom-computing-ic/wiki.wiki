@@ -23,8 +23,8 @@ If you are using C shell, add the following lines to ~/.cshrc:
 
 ```
 # Licence server
-setenv LM_LICENSE_FILE 27000@chicken:1717@lanner:1717@ee-fs1.ee.ic.ac.uk
-setenv XILINXD_LICENSE_FILE 27000@chicken:1717@lanner:1717@ee-fs1.ee.ic.ac.uk
+setenv LM_LICENSE_FILE 27000@chicken
+setenv XILINXD_LICENSE_FILE 27000@chicken
 # Maxcompiler
 source /vol/cc/opt/maxeler/maxcompiler-2013.2.2/settings.csh
 # Xilinx ISE
@@ -48,8 +48,8 @@ If you are using bash, add the following lines to ~/.bashrc:
 
 ```
 # Licence server
-export LM_LICENSE_FILE=27000@chicken:1717@lanner:1717@ee-fs1.ee.ic.ac.uk
-export XILINXD_LICENSE_FILE=27000@chicken:1717@lanner:1717@ee-fs1.ee.ic.ac.uk
+export LM_LICENSE_FILE=27000@chicken
+export XILINXD_LICENSE_FILE=27000@chicken
 # Maxcompiler
 source /vol/cc/opt/maxeler/maxcompiler-2013.2.2/settings.sh
 # Xilinx ISE
