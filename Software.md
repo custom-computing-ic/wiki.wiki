@@ -14,7 +14,7 @@ The following software is installed in /vol/cc/opt :
 
  1. Intel Composer XE 2011 SP1.10.319
  2. Matlab R2012b
- 3. MaxCompiler/MaxGenFD/MaxTCP/MaxVM 2012.1
+ 3. MaxCompiler/MaxGenFD/MaxTCP/MaxVM 2015.1
  4. ModelTech ModelSim SE 6.6a
  5. NVIDIA CUDA SDK 5
  6. SystemC 2.3.0
