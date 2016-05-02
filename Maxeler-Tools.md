@@ -8,10 +8,9 @@ best starting point.
 
 Please check the documents below for information on how to use the Maxeler tools:
 
- 1. Official tutorial, manual, and API: /vol/cc/opt/maxeler/maxcompiler-2013.2.2/docs/
- 2. Official example source code: /vol/cc/opt/maxeler/maxcompiler-2013.2.2/examples/
- 3. CC group's shared source code on Bitbucket (ask the administrator for access): https://bitbucket.org/customcomputing/dfe-snippets
- 4. Our page on MaxelerTools
+ 1. Official tutorial, manual, and API: /vol/cc/opt/maxeler/maxcompiler-*/docs/
+ 2. Official example source code: /vol/cc/opt/maxeler/maxcompiler-*/examples/
+ 3. Our page on MaxelerTools
 
 ### Maxeler Virtual Machine
 
