@@ -33,49 +33,11 @@ All of these are tested and commented extensively and include useful mini-projec
 __Note! This is a private repository so please contact members to gain read access.__
 
 ## Building Max4/Maia designs
-Building Max4 designs requires an X server: some of the Altera utilities seem to need this to function properly. It seems that for MaxCompiler 2013.2.2 at least the VHDL/netlist generator requires an X server; later compilation stages don't seem to use this. Though, in the later versions of MaxCompiler we cannot expect some later compile stage require no X server. Thus, there're two workarounds:
+Building Max4 designs requires an X server: some of the Altera utilities seem to need this to function properly. It seems that for MaxCompiler 2013.2.2 at least the VHDL/netlist generator requires an X server; later compilation stages don't seem to use this.
 
 
-### Fragile: using X forwarding and screen
+### Using VNC
 
-__Note:__ this works for MaxCompiler 2013.2.2, but there's no guarantee it will for older and newer versions.a
-
-Using X forwarding is the simplest way to go around this issue. This creates a proxy on the remote machine which forwards all X requests to your local workstation/laptop.
-
-You can set this up by using the ` -X ` (or ` -Y `, if you rely on your connection) flag to ssh. Example:
-
-```
-[user@localmachine ~]$ ssh -X cccad1
-```
-
-Next, in order to keep your compilation (several hours) going without fear your connection drops, you can use `screen`. It keeps your shell persistent, along with Maxeler build processes, regardless of how stable your ssh connection is. With this tool you can start hardware compilation as normal, wait for some stage of compilation and then 'detach' yourself from the screen shell and even close the remote connection completely --- your compilation will still keep going and you can 'attach' to it later on.  Example:
-
-```
-[user@localmachine ~]$ ssh -X cccad1
-[user@cccad1 /path/to/maxeler/project]$ screen
-[user@cccad1 /path/to/maxeler/project]$ make build
-```
-__Note:__ you need to wait for VHDL/netlist generation to complete before you can safely detach. Otherwise, at the time you detach, Altera CoreGen may fail to run as it requires X server.
-
-To detach from this screen, press Ctrl-A, then Ctrl-D. It should keep going in the background. You can re-attach to it with:
-
-```
-[user@cccad1 /path/to/maxeler/project]$ screen -r
-```
-
-Use `screen -ls` to list all active screens then `screen -r` to attach to a specific one:
-
-```
-[user@cccad1 /path/to/maxeler/project]$ screen -ls
-There are screens on:
-	15287.pts-21.cccad1	(Detached)
-	32121.pts-52.cccad1	(Detached)
-2 Sockets in /var/run/screen/S-user
-[user@cccad1 /path/to/maxeler/project]$ screen -r 15287.pts-21.cccad1
-```
-You can find an informal intro to `screen` [here](http://www.rackaid.com/resources/linux-screen-tutorial-and-how-to/) and more [here](http://en.gentoo-wiki.com/wiki/Screen).
-
-### Stable: Using VNC
 This creates a virtual display on the remote server to which the Altera backend can connect. This is more reliable, since everything runs locally on the cccad1 server.
 
 First you must start a VNC server:
@@ -97,3 +59,34 @@ Then you must set the DISPLAY environment variable to tell applications which di
 [user@cccad1 ~]$ export DISPLAY=cccad1.doc.ic.ac.uk:<port>
 [user@cccad1 /path/to/maxeler/project]$ make 
 ```
+
+## Using Screen
+
+
+Use screen to run the MaxCompiler build process, independently of your log in shell.
+This way you can: create a screen session, start your build, detach, log out and log back in whenever you want to check the build status.
+
+```
+[user@cccad1 /path/to/maxeler/project]$ screen
+[user@cccad1 /path/to/maxeler/project]$ vncserver :1314  ## start a vnc server on port 1314 (change to whatever)
+[user@cccad1 /path/to/maxeler/project]$ export DISPLAY=cccad1.doc.ic.ac.uk:1314
+[user@cccad1 /path/to/maxeler/project]$ make build
+```
+
+To detach from this screen, press Ctrl-A, then Ctrl-D. You can re-attach to it with:
+
+```
+[user@cccad1 /path/to/maxeler/project]$ screen -r
+```
+
+Use `screen -ls` to list all active screens then `screen -r` to attach to a specific one:
+
+```
+[user@cccad1 /path/to/maxeler/project]$ screen -ls
+There are screens on:
+	15287.pts-21.cccad1	(Detached)
+	32121.pts-52.cccad1	(Detached)
+2 Sockets in /var/run/screen/S-user
+[user@cccad1 /path/to/maxeler/project]$ screen -r 15287.pts-21.cccad1
+```
+You can find an informal intro to `screen` [here](http://www.rackaid.com/resources/linux-screen-tutorial-and-how-to/) and more [here](http://en.gentoo-wiki.com/wiki/Screen).
