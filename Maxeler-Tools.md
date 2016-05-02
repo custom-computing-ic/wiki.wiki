@@ -25,21 +25,22 @@ but for hardware builds you will have to use the cccad
 servers.
 
 ### Maxeler Examples
-We collected a set of examples and benchmark designs at https://bitbucket.org/customcomputing/dfe-snippets.
+
+We collected a set of examples and benchmark designs at https://github.com/custom-computing-ic/dfe-snippets.
 
 All of these are tested and commented extensively and include useful mini-projects (e.g. various floating-point reduction schemes, sorting networks, resource usage benchmarks).
 
-__Note! This is a private repository so please contact members to gain read access.__
+__This is a public repository enjoy!__
 
-## Building Max4/Maia designs
-Building Max4 designs requires an X server: some of the Altera utilities seem to need this to function properly. It seems that for MaxCompiler 2013.2.2 at least the VHDL/netlist generator requires an X server; later compilation stages don't seem to use this.
+## Building Maia designs
 
+Building Maia designs requires an X server: some of the Altera utilities seem to need this to function properly. It seems that at least the VHDL/netlist generator requires an X server; later compilation stages don't seem to use this.
 
 ### Using VNC
 
-This creates a virtual display on the remote server to which the Altera backend can connect. This is more reliable, since everything runs locally on the cccad1 server.
+You can create a virtual, local display on the remote server to which the Altera backend can connect. This is more reliable, since everything runs locally on the build machine.
 
-First you must start a VNC server:
+You start a VNC server with:
 
 ```
 [user@cccad1 ~]$ vncserver :<port>
@@ -61,7 +62,6 @@ Then you must set the DISPLAY environment variable to tell applications which di
 
 ## Using Screen
 
-
 Use screen to run the MaxCompiler build process, independently of your log in shell.
 This way you can: create a screen session, start your build, detach, log out and log back in whenever you want to check the build status.
 
@@ -71,6 +71,8 @@ This way you can: create a screen session, start your build, detach, log out and
 [user@cccad1 /path/to/maxeler/project]$ export DISPLAY=cccad1.doc.ic.ac.uk:1314
 [user@cccad1 /path/to/maxeler/project]$ make build
 ```
+_Note 1! Host name should machine the machine you are logged on_
+_Note 2! Update port as necessary_
 
 To detach from this screen, press Ctrl-A, then Ctrl-D. You can re-attach to it with:
 
