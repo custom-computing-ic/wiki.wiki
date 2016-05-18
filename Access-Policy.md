@@ -5,7 +5,7 @@ Most of our resources are accessible to everyone working with the group but a fe
 |--------------------------|-------------------|----------------------------------------------|
 |                          |                   |                                              |
 | cccad1                   | all     | multi-threaded jobs                          |
-| cccad2 - 3           | PhDs & staff | multi-threaded jobs                          |
+| cccad2 - 4          | PhDs & staff | multi-threaded jobs                          |
 | maxnode1~2               | all     | test Maxeler Vectis designs                  |
 | maia01                   | all     | test Maxeler Maia designs                    |
 | axel0*                   | all     | test GPU designs                             |
