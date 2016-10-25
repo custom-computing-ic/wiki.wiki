@@ -12,8 +12,9 @@ The following hardware is available on our Axel Cluster.
 | axel04      | i7 950                  , 12GB DDR3-1600      , 1TB HDD       ,  Tesla C2070 |
 | axel06      | i7 950                  , 12GB DDR3-1600      , 1TB HDD       ,   GTX 580    |
 | axel07      | i7 950  , 24GB DDR3-1600      , 1TB HDD       ,   GTX 580,                   |
-| maxnode1    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
-| maxnode2    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
+| maxnode1    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 8X MAX3                            |
+| maxnode2    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 8X MAX3                            |
+| maxnode3    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 8X MAX3                            |
 | maxstation1 | i7 870, 16GB DDR3-1600      , 500GB  , MAX3                                  |
 | maxstation2 | i7 870, 16GB DDR3-1600      , 500GB  , MAX3                                  |
 | maia01      | Dual E5-2640, 64GB DDR3-1333 , 1TB HDD RAID 1,                               |
