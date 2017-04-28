@@ -18,4 +18,6 @@ __Important__
 
 2. Don't use cccad2-3 if you are not a PhD student or staff at _Imperial College London_
 
+3. Limit the number of hardware build processes you run to at most 2 per machine. If you are using multiple cost tables, please note that each cost table counts as a separate build process. This is necessary because hardware build require a large amount of RAM (up to 24GB per process). If you require more resources, please discuss with the system administrator beforehand.
+
 _We reserve the right to kill any jobs which do not respect these rules._
