@@ -71,8 +71,9 @@ This way you can: create a screen session, start your build, detach, log out and
 [user@cccad1 /path/to/maxeler/project]$ export DISPLAY=cccad1.doc.ic.ac.uk:1314
 [user@cccad1 /path/to/maxeler/project]$ make build
 ```
-_Note 1! Host name should machine the machine you are logged on_
-_Note 2! Update port as necessary_
+
+> Note #1: Hostname (e.g. `cccad1.doc.ic.ac.uk`) should be the name of the machine you are logging on
+> Note #2: Update VNC port (e.g. `1314`) as necessary
 
 To detach from this screen, press Ctrl-A, then Ctrl-D. You can re-attach to it with:
 
