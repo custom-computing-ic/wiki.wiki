@@ -72,9 +72,9 @@ This way you can: create a screen session, start your build, detach, log out and
 [user@cccad1 /path/to/maxeler/project]$ make build
 ```
 
-> Note #1: Hostname (e.g. `cccad1.doc.ic.ac.uk`) should be the name of the machine you are logging on
+> Note #1: Hostname (i.e. `cccad1.doc.ic.ac.uk`) should be the name of the machine you are logging on
 >
-> Note #2: Update VNC port (e.g. `1314`) as necessary
+> Note #2: Update VNC port (i.e. `1314`) as necessary
 
 To detach from this screen, press Ctrl-A, then Ctrl-D. You can re-attach to it with:
 
