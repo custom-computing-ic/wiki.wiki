@@ -1,9 +1,6 @@
-To use CC systems and tools, you need to set up your environment:
+To use CC systems and tools, you need to set up your environment and licenses for the tools.
 
- 1. Set environment variables
- 2. Set up the licenses for the tools
-
-You can find your shell version with `echo $SHELL`. Then follow either
+First, find your shell version with `echo $SHELL`. Then follow either
 the C shell or Bash guides below.
 
 ## C Shell (tcsh)
