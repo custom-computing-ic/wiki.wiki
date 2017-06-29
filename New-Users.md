@@ -65,7 +65,7 @@ __Note__:
 
 Your environment setup depends on the tools you plan to use.
 Please check the relevant pages for how to set these up:
-1. [[Maxeler Tools]]
+1. [Maxeler Tools Setup](https://github.com/custom-computing-ic/wiki/wiki/Maxeler-Tools#environment-setup-on-axel-cluster)
 2. [CUDA, Matlab, Intel Compilers](https://github.com/custom-computing-ic/wiki/wiki/Software#environment-setup)
 
 ### Licenses
