@@ -12,6 +12,49 @@ Please check the documents below for information on how to use the Maxeler tools
  2. Official example source code: /vol/cc/opt/maxeler/maxcompiler-*/examples/
  3. Our page on MaxelerTools
 
+### Environment Setup
+
+First, find your shell version with `echo $SHELL`. Then follow either
+the C shell or Bash guides below.
+
+## C Shell (tcsh)
+
+If you are using C shell, add the following lines to ~/.cshrc. _Make sure
+to update to the required tool versions_.
+
+```
+# Licence server
+setenv LM_LICENSE_FILE 27000@chicken
+setenv XILINXD_LICENSE_FILE 27000@chicken
+# Maxcompiler
+source /vol/cc/opt/maxeler/maxcompiler-2013.2.2/settings.csh
+# Xilinx ISE
+source /vol/cc/opt/Xilinx/13.3/ISE_DS/settings64.csh
+# Altera Quartus
+setenv QUARTUS_ROOTDIR "/vol/cc/opt/altera/13.1/quartus"
+setenv PATH ${PATH}:/vol/cc/opt/altera/13.1/quartus/bin
+
+```
+
+## Bash Shell
+
+If you are using bash, add the following lines to ~/.bashrc. _Make sure
+to update to the required tool versions_.
+
+```
+# Licence server
+export LM_LICENSE_FILE=27000@chicken
+export XILINXD_LICENSE_FILE=27000@chicken
+# Maxcompiler
+source /vol/cc/opt/maxeler/maxcompiler-2013.2.2/settings.sh
+# Xilinx ISE
+source /vol/cc/opt/Xilinx/13.3/ISE_DS/settings64.sh
+# Altera Quartus
+export QUARTUS_ROOTDIR="/vol/cc/opt/altera/13.0/quartus"
+export PATH=${PATH}:/vol/cc/opt/altera/13.0/quartus/bin
+```
+
+
 ### Maxeler Virtual Machine
 
 A Maxeler virtual machine image is available in
@@ -93,3 +136,19 @@ There are screens on:
 [user@cccad1 /path/to/maxeler/project]$ screen -r 15287.pts-21.cccad1
 ```
 You can find an informal intro to `screen` [here](http://www.rackaid.com/resources/linux-screen-tutorial-and-how-to/) and more [here](http://en.gentoo-wiki.com/wiki/Screen).
+
+## Testing your Setup
+
+To check your installation is correct, log in to cccad1 and run
+MaxIDE. Import one of the tutorials and run it in simulation (check
+the maxcompiler manual for instructions on how to do this). For
+example:
+
+```
+ssh -X shell4.doc.ic.ac.uk
+ssh -X cccad1
+maxide
+```
+
+__Note!__ If you are running this from within the college network,
+you don't need the first line
