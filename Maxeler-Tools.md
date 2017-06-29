@@ -22,7 +22,10 @@ and contributions from all users
 ## Maxeler Virtual Machine
 
 Maxeler virtual machine images are available in
-/vol/cc/opt/maxeler/MaxCompilerVM-*.zip.
+/vol/cc/opt/maxeler/MaxCompilerVM-*.zip. There are useful
+for working locally, for example while doing tutorials, but
+ultimately we recommend to use the Axel Cluster as early as possible
+to prevent issues arising late in the process due to environment mismatch.
 
 Copy, extract and import this with any virtual machine
 software (e.g. VMWare Player or Oracle VirtualBox).
