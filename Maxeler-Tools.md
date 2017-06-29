@@ -13,7 +13,8 @@ Please check the documents below for information on how to use the Maxeler tools
 Great resources are also:
 
 1. our [dfe-snippets repository](https://github.com/custom-computing-ic/dfe-snippets) containing many 
-designs, useful scripts, tools and examples
+designs, useful scripts, tools and examples; this is an open source project and we encourage feedback, 
+and contributions from all users
 2. the [Maxeler github page](https://github.com/maxeler)
 3. the [Maxeler App Gallery](http://appgallery.maxeler.com/#/) 
 
@@ -77,14 +78,6 @@ software (e.g. VMWare Player or Oracle VirtualBox).
 
 The image contains all the required setup for simulation builds and runs,
 but for hardware builds you will have to use the cccad servers.
-
-### Maxeler Examples
-
-We collected a set of examples and benchmark designs at https://github.com/custom-computing-ic/dfe-snippets.
-
-All of these are tested and commented extensively and include useful mini-projects (e.g. various floating-point reduction schemes, sorting networks, resource usage benchmarks).
-
-__This is a public repository enjoy!__
 
 ## Building Maia designs
 
