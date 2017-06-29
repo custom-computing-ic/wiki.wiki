@@ -1,12 +1,11 @@
 To use CC systems and tools, you need to set up your environment and licenses for the tools.
 
-First, find your shell version with `echo $SHELL`. Then follow either
-the C shell or Bash guides below.
+
+# Connecting
 
 ## Linux Servers
    
-You should have access to any of our public servers (see AxelCluster
-for access and usage policy) from within the departmental network. For example
+You should have access to any of our public servers from within the departmental network - see. For example
 
 ```
 ssh shell4.doc.ic.ac.uk
@@ -42,6 +41,11 @@ __Note__:
   1. the domain is "WIN" (alternatively, prefix your username with "WIN\<USERNAME>")
   2. AFAIK this ts server is only accessible within IC, so you have to go through shell
 
+# Setting Up Your Environment
+
+
+First, find your shell version with `echo $SHELL`. Then follow either
+the C shell or Bash guides below.
 
 ## C Shell (tcsh)
 
