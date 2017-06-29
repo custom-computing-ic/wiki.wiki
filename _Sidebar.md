@@ -1,5 +1,5 @@
 * [[Home]]
-* New Users
+* [[New Users]]
   1. [[Services available]]
   2. [[Setup]]
   3. [[Connecting]]
