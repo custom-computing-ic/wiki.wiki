@@ -39,7 +39,6 @@ source /vol/cc/opt/Xilinx/13.3/ISE_DS/settings64.csh
 # Altera Quartus
 setenv QUARTUS_ROOTDIR "/vol/cc/opt/altera/13.1/quartus"
 setenv PATH ${PATH}:/vol/cc/opt/altera/13.1/quartus/bin
-
 ```
 
 If you use bash, add the following lines to ~/.bashrc. _Make sure
