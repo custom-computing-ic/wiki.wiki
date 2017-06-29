@@ -2,7 +2,7 @@ Many people in our group use the Maxeler compiler and
 boards. If you are a BEng, MEng or MSc student in the Department of Computing, this is probably the
 best starting point.
 
-### Documentation and Resources
+## Documentation and Resources
 
 Please check the documents below for information on how to use the Maxeler tools:
 
@@ -18,7 +18,7 @@ and contributions from all users
 2. the [Maxeler github page](https://github.com/maxeler)
 3. the [Maxeler App Gallery](http://appgallery.maxeler.com/#/) 
 
-### Maxeler Virtual Machine
+## Maxeler Virtual Machine
 
 Maxeler virtual machine images are available in
 /vol/cc/opt/maxeler/MaxCompilerVM-*.zip.
@@ -29,7 +29,7 @@ software (e.g. VMWare Player or Oracle VirtualBox).
 The image contains all the required setup for simulation builds and runs,
 but for hardware builds you will have to use the cccad servers.
 
-### Environment Setup on Axel Cluster
+## Environment Setup on Axel Cluster
 
 To use the tools for simulation on the Axel Cluster and, eventually,
 to build your designs in hardware and run them on Maxeler devices you
