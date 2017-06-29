@@ -18,9 +18,22 @@ and contributions from all users
 2. the [Maxeler github page](https://github.com/maxeler)
 3. the [Maxeler App Gallery](http://appgallery.maxeler.com/#/) 
 
-### Environment Setup
+### Maxeler Virtual Machine
 
-To use the tools you must set up your environment correctly.
+A Maxeler virtual machine images are available in
+/vol/cc/opt/maxeler/MaxCompilerVM-*.zip.
+
+Copy, extract and import this with any virtual machine
+software (e.g. VMWare Player or Oracle VirtualBox).
+
+The image contains all the required setup for simulation builds and runs,
+but for hardware builds you will have to use the cccad servers.
+
+### Environment Setup on Axel Cluster
+
+To use the tools for simulation on the Axel Cluster and, eventually, to 
+be able to build your designs in hardware and run them on Maxeler devices you
+must set up your environment.
 
 First, find your shell version with `echo $SHELL`. Then follow either
 the C shell or Bash guides below.
@@ -67,16 +80,7 @@ ssh -X cccad1
 maxide
 ```
 
-### Maxeler Virtual Machine
 
-A Maxeler virtual machine images are available in
-/vol/cc/opt/maxeler/MaxCompilerVM-*.zip.
-
-Copy, extract and import this with any virtual machine
-software (e.g. VMWare Player or Oracle VirtualBox).
-
-The image contains all the required setup for simulation builds and runs,
-but for hardware builds you will have to use the cccad servers.
 
 ## Building Maia designs
 
