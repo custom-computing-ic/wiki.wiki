@@ -20,7 +20,7 @@ and contributions from all users
 
 ### Maxeler Virtual Machine
 
-A Maxeler virtual machine images are available in
+Maxeler virtual machine images are available in
 /vol/cc/opt/maxeler/MaxCompilerVM-*.zip.
 
 Copy, extract and import this with any virtual machine
@@ -31,8 +31,8 @@ but for hardware builds you will have to use the cccad servers.
 
 ### Environment Setup on Axel Cluster
 
-To use the tools for simulation on the Axel Cluster and, eventually, to 
-be able to build your designs in hardware and run them on Maxeler devices you
+To use the tools for simulation on the Axel Cluster and, eventually,
+to build your designs in hardware and run them on Maxeler devices you
 must set up your environment.
 
 First, find your shell version with `echo $SHELL`. Then follow either
@@ -80,15 +80,13 @@ ssh -X cccad1
 maxide
 ```
 
-
-
 ## Building Maia designs
 
-Building Maia designs requires an X server: some of the Altera utilities seem to need this to function properly. It seems that at least the VHDL/netlist generator requires an X server; later compilation stages don't seem to use this.
+Building Maia designs requires an X server: Altera utilities need this to function.
 
 ### Using VNC
 
-You can create a virtual, local display on the remote server to which the Altera backend can connect. This is more reliable, since everything runs locally on the build machine.
+You can create a virtual, local display on the remote server to which the Altera backend can connect. This is reliable, since everything runs locally on the build machine.
 
 You start a VNC server with:
 
@@ -103,7 +101,7 @@ Log file is /homes/user/.vnc/cccad1.doc.ic.ac.uk:<port>.log
 ```
 __Note! Replace <port> with a currently unused port number (you will get errors if the port number is already in use).__
 
-Then you must set the DISPLAY environment variable to tell applications which display to connect to and then run the build as usual:
+Then, set the DISPLAY environment variable to tell applications which display to connect to and then run the build as usual:
 
 ```
 [user@cccad1 ~]$ export DISPLAY=cccad1.doc.ic.ac.uk:<port>
@@ -126,13 +124,9 @@ This way you can: create a screen session, start your build, detach, log out and
 >
 > Note #2: Update VNC port (i.e. `1314`) as necessary
 
-To detach from this screen, press Ctrl-A, then Ctrl-D. You can re-attach to it with:
+To detach from this screen, use Ctrl-A, then Ctrl-D.
 
-```
-[user@cccad1 /path/to/maxeler/project]$ screen -r
-```
-
-Use `screen -ls` to list all active screens then `screen -r` to attach to a specific one:
+To reattach, use `screen -ls` lists active screens then `screen -r` to attach to a specific one:
 
 ```
 [user@cccad1 /path/to/maxeler/project]$ screen -ls
@@ -143,4 +137,6 @@ There are screens on:
 [user@cccad1 /path/to/maxeler/project]$ screen -r 15287.pts-21.cccad1
 ```
 You can find an informal intro to `screen` [here](http://www.rackaid.com/resources/linux-screen-tutorial-and-how-to/) and more [here](http://en.gentoo-wiki.com/wiki/Screen).
+
+A good alternative to screen is [tmux](https://github.com/tmux/tmux/wiki).
 
