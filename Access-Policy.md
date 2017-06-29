@@ -20,4 +20,6 @@ __Important__
 
 3. Limit the number of hardware build processes you run to at most 2 per machine. Each cost table counts as a separate build process. This is necessary because hardware build require a large amount of RAM, up to 24GB per process. If you require more resources, please discuss with the system administrator beforehand.
 
+4. Clean your disk space regularly. Hardware builds require a large amount of disk space up to 10GB per cost table. After the hardware build finishes only the .max file and resource usage information are necessary for experimental results. Please remove all other files, to reduce disk usage.
+
 _We reserve the right to kill any jobs which do not respect these rules._
