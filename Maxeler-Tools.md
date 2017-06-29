@@ -15,6 +15,7 @@ Great resources are also:
 1. our [dfe-snippets repository](https://github.com/custom-computing-ic/dfe-snippets) containing many 
 designs, useful scripts, tools and examples; this is an open source project and we encourage feedback, 
 and contributions from all users
+2. the [CC GitHub Repositories](https://github.com/custom-computing-ic)
 2. the [Maxeler github page](https://github.com/maxeler)
 3. the [Maxeler App Gallery](http://appgallery.maxeler.com/#/) 
 
