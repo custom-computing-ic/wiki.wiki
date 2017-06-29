@@ -1,21 +1,10 @@
-A bit of setup is required to get you started. This will tell Linux
-how to access our tools. You have to:
+To use CC systems and tools, you need to set up your environment:
 
- 1. Set some environment variables
- 2. Set up the licenses for the tools we are using
+ 1. Set environment variables
+ 2. Set up the licenses for the tools
 
-If you are unsure which shell you are using run (on any DoC
-machine) the following command replacing userId with your own :
-
-```
-grep userId /etc/passwd
-```
-
-The last entry (e.g. /bin/tcsh, /bin/bash) is your shell.
-
-__Note__ The default shell on CSG Linux machines is cshell, so
-if you haven't changed this specifically, this is most likely
-what you are using.
+You can find your shell version with `echo $SHELL`. Then follow either
+the C shell or Bash guides below.
 
 ## C Shell (tcsh)
 
