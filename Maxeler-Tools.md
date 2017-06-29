@@ -1,18 +1,25 @@
 Many people in our group use the Maxeler compiler and
-boards. These speedup the development time by providing a higher
-level API to create hardware designs. If you are a BEng, MEng or
-MSc student in the Department of Computing, this is probably the
+boards. If you are a BEng, MEng or MSc student in the Department of Computing, this is probably the
 best starting point.
 
-### Documentation
+### Documentation and Resources
 
 Please check the documents below for information on how to use the Maxeler tools:
 
  1. Official tutorial, manual, and API: /vol/cc/opt/maxeler/maxcompiler-*/docs/
  2. Official example source code: /vol/cc/opt/maxeler/maxcompiler-*/examples/
- 3. Our page on MaxelerTools
+ 3. This page includes information specific to our setup
+
+Great resources are also:
+
+1. our [dfe-snippets repository](https://github.com/custom-computing-ic/dfe-snippets) containing many 
+designs, useful scripts, tools and examples
+2. the [Maxeler github page](https://github.com/maxeler)
+3. the [Maxeler App Gallery](http://appgallery.maxeler.com/#/) 
 
 ### Environment Setup
+
+To use the tools you must set up your environment correctly.
 
 First, find your shell version with `echo $SHELL`. Then follow either
 the C shell or Bash guides below.
@@ -50,9 +57,19 @@ export QUARTUS_ROOTDIR="/vol/cc/opt/altera/13.0/quartus"
 export PATH=${PATH}:/vol/cc/opt/altera/13.0/quartus/bin
 ```
 
+To check your setup is correct, log in to cccad1 and run MaxIDE. 
+Import one of the tutorials and run it in simulation - check
+the maxcompiler manual for instructions on how to do this. For example:
+
+```
+ssh -X shell4.doc.ic.ac.uk  # only necessary if running from outside the College network
+ssh -X cccad1
+maxide
+```
+
 ### Maxeler Virtual Machine
 
-Maxeler virtual machine images are available in
+A Maxeler virtual machine images are available in
 /vol/cc/opt/maxeler/MaxCompilerVM-*.zip.
 
 Copy, extract and import this with any virtual machine
@@ -131,18 +148,3 @@ There are screens on:
 ```
 You can find an informal intro to `screen` [here](http://www.rackaid.com/resources/linux-screen-tutorial-and-how-to/) and more [here](http://en.gentoo-wiki.com/wiki/Screen).
 
-## Testing your Setup
-
-To check your installation is correct, log in to cccad1 and run
-MaxIDE. Import one of the tutorials and run it in simulation (check
-the maxcompiler manual for instructions on how to do this). For
-example:
-
-```
-ssh -X shell4.doc.ic.ac.uk
-ssh -X cccad1
-maxide
-```
-
-__Note!__ If you are running this from within the college network,
-you don't need the first line
