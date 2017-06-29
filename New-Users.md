@@ -77,7 +77,7 @@ copy the Xilinx license with:
 cp  /vol/cc/opt/Xilinx/license/aurora8b10b.lic ~/.Xilinx/
 ```
 
-Also, _to circumvent a MaxCompiler bug you must add the following
+Also, if you plan to use MaxCompiler, _to circumvent a bug on older versions, you must add the following
 line_ to your ~/.MaxCompiler_build_user.conf:
 
 ```
