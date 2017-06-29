@@ -5,8 +5,8 @@
   3. [Connecting](https://github.com/custom-computing-ic/wiki/wiki/New-Users#connecting)
   4. [[Testing]]
 * [[Axel Cluster]]
-  2. [[Hardware]]
-  3. [[Software]]
+  1. [[Hardware]]
+  2. [[Software]]
 * [[Maxeler Tools]]
 * [[Access Policy]]
 * [[FAQ]]
