@@ -50,7 +50,7 @@ to update to the required tool versions_.
 setenv LM_LICENSE_FILE 27000@chicken
 setenv XILINXD_LICENSE_FILE 27000@chicken
 # Maxcompiler
-source /vol/cc/opt/maxeler/maxcompiler-2013.2.2/settings.csh
+source /vol/cc/opt/maxeler/maxcompiler-2015.2/settings.csh
 # Xilinx ISE
 source /vol/cc/opt/Xilinx/13.3/ISE_DS/settings64.csh
 # Altera Quartus
