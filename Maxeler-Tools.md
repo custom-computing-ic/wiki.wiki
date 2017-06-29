@@ -17,9 +17,7 @@ Please check the documents below for information on how to use the Maxeler tools
 First, find your shell version with `echo $SHELL`. Then follow either
 the C shell or Bash guides below.
 
-## C Shell (tcsh)
-
-If you are using C shell, add the following lines to ~/.cshrc. _Make sure
+If you use C shell, add the following lines to ~/.cshrc. _Make sure
 to update to the required tool versions_.
 
 ```
@@ -36,9 +34,7 @@ setenv PATH ${PATH}:/vol/cc/opt/altera/13.1/quartus/bin
 
 ```
 
-## Bash Shell
-
-If you are using bash, add the following lines to ~/.bashrc. _Make sure
+If you use bash, add the following lines to ~/.bashrc. _Make sure
 to update to the required tool versions_.
 
 ```
@@ -46,7 +42,7 @@ to update to the required tool versions_.
 export LM_LICENSE_FILE=27000@chicken
 export XILINXD_LICENSE_FILE=27000@chicken
 # Maxcompiler
-source /vol/cc/opt/maxeler/maxcompiler-2013.2.2/settings.sh
+source /vol/cc/opt/maxeler/maxcompiler-2015.2/settings.sh
 # Xilinx ISE
 source /vol/cc/opt/Xilinx/13.3/ISE_DS/settings64.sh
 # Altera Quartus
@@ -54,18 +50,16 @@ export QUARTUS_ROOTDIR="/vol/cc/opt/altera/13.0/quartus"
 export PATH=${PATH}:/vol/cc/opt/altera/13.0/quartus/bin
 ```
 
-
 ### Maxeler Virtual Machine
 
-A Maxeler virtual machine image is available in
-/vol/cc/opt/maxeler/MaxCompilerVM-2013.2.2.zip.
+Maxeler virtual machine images are available in
+/vol/cc/opt/maxeler/MaxCompilerVM-*.zip.
 
 Copy, extract and import this with any virtual machine
 software (e.g. VMWare Player or Oracle VirtualBox).
 
-The image contains all the required setup for simulation builds,
-but for hardware builds you will have to use the cccad
-servers.
+The image contains all the required setup for simulation builds and runs,
+but for hardware builds you will have to use the cccad servers.
 
 ### Maxeler Examples
 
