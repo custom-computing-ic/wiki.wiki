@@ -8,7 +8,8 @@ the C shell or Bash guides below.
 
 ## C Shell (tcsh)
 
-If you are using C shell, add the following lines to ~/.cshrc:
+If you are using C shell, add the following lines to ~/.cshrc. _Make sure
+to update to the required tool versions_.
 
 ```
 # Licence server
@@ -33,7 +34,8 @@ source /vol/cc/opt/intel/composer_xe_2011_sp1.10.319/bin/compilervars.csh intel6
 
 ## Bash Shell
 
-If you are using bash, add the following lines to ~/.bashrc:
+If you are using bash, add the following lines to ~/.bashrc. _Make sure
+to update to the required tool versions_.
 
 ```
 # Licence server
@@ -55,10 +57,6 @@ export LD_LIBRARY_PATH="/vol/cc/opt/cuda/lib64":${LD_LIBRARY_PATH}
 # Intel Compiler
 source /vol/cc/opt/intel/composer_xe_2011_sp1.10.319/bin/compilervars.sh intel64
 ```
-
-__Note__ Change the version number when necessary.
-
-
 
 ## Licenses
 
