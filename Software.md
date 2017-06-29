@@ -39,3 +39,29 @@ nvidia-smi -a
 6. cmake 3.2.2 (/opt/cmake/bin/cmake)
 7. clang built from sources on 11.04.2015 (/opt/clang/) - this includes static analyzer tool
 
+You may need to configure your environment to access the tools, for example for bash you could
+add the following lines to ~/.bashrc:
+
+```
+# Matlab
+setenv PATH ${PATH}:/vol/cc/opt/MATLAB/R2012b/bin
+setenv LD_LIBRARY_PATH "/vol/cc/opt/MATLAB/R2012b/bin":${LD_LIBRARY_PATH}
+# CUDA
+setenv PATH ${PATH}:"/vol/cc/opt/cuda/bin"
+setenv LD_LIBRARY_PATH "/vol/cc/opt/cuda/lib64":${LD_LIBRARY_PATH}
+# Intel Compiler
+source /vol/cc/opt/intel/composer_xe_2011_sp1.10.319/bin/compilervars.csh intel64
+```
+
+or for C shell you could add the following to your ~/.cshrc:
+
+```
+# Matlab
+setenv PATH ${PATH}:/vol/cc/opt/MATLAB/R2012b/bin
+setenv LD_LIBRARY_PATH "/vol/cc/opt/MATLAB/R2012b/bin":${LD_LIBRARY_PATH}
+# CUDA
+setenv PATH ${PATH}:"/vol/cc/opt/cuda/bin"
+setenv LD_LIBRARY_PATH "/vol/cc/opt/cuda/lib64":${LD_LIBRARY_PATH}
+# Intel Compiler
+source /vol/cc/opt/intel/composer_xe_2011_sp1.10.319/bin/compilervars.csh intel64
+```
