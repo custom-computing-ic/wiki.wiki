@@ -39,6 +39,8 @@ nvidia-smi -a
 6. cmake 3.2.2 (/opt/cmake/bin/cmake)
 7. clang built from sources on 11.04.2015 (/opt/clang/) - this includes static analyzer tool
 
+## Environment Setup
+
 You may need to configure your environment to access the tools, for example for bash you could
 add the following lines to ~/.bashrc:
 
