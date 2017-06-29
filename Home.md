@@ -1,4 +1,4 @@
-Welcome to the CC User wiki. This a great place to start for all new members, visting staff, summer students etc. 
+Welcome to the CC User wiki. This a great place to start for all new members, visiting staff and summer students. 
 
 Please read these pages, before using our systems, to find out about:
 
@@ -9,3 +9,4 @@ Please read these pages, before using our systems, to find out about:
 4. [Access policy and general rules of conduct](https://github.com/custom-computing-ic/wiki/wiki/Access-Policy)
 5. [Frequently Asked Questions](https://github.com/custom-computing-ic/wiki/wiki/FAQ)
 
+Please read carefully and observe our access policy and rules of conduct at all times. __Any deviation may result in immediate job termination and provisional or permanent access ban__.
