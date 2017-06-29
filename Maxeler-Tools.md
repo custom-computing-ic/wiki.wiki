@@ -84,6 +84,22 @@ maxide
 
 Building Maia designs requires an X server: Altera utilities need this to function.
 
+### Using X Forwarding
+
+A simple option, is to enable X forwarding from a local machine _with an active X server_,
+for example a lab machine, or your own desktop:
+
+```
+ssh -X cccad1
+cd /path/to/build/directory
+make build
+```
+
+Note though that because the process dependes on the network
+connection between your client and the build machine, it may not be 
+very reliable: the build process can last anywhere between 1 hour to a few days,
+and maintaining a permanent connection throughout is somewhat unlikely.
+
 ### Using VNC
 
 You can create a virtual, local display on the remote server to which the Altera backend can connect. This is reliable, since everything runs locally on the build machine.
