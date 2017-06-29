@@ -124,7 +124,7 @@ Then, set the DISPLAY environment variable to tell applications which display to
 [user@cccad1 /path/to/maxeler/project]$ make 
 ```
 
-## Using Screen
+### Using Screen
 
 Use screen to run the MaxCompiler build process, independently of your log in shell.
 This way you can: create a screen session, start your build, detach, log out and log back in whenever you want to check the build status.
