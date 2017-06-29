@@ -2,11 +2,11 @@
 * [[New Users]]
   1. [[Services available]]
   2. [[Setup]]
-  3. [[Connecting]]
+  3. [Connecting](https://github.com/custom-computing-ic/wiki/wiki/New-Users#connecting)
   4. [[Testing]]
 * [[Axel Cluster]]
-  1. [[Access Policy]]
   2. [[Hardware]]
   3. [[Software]]
 * [[Maxeler Tools]]
+* [[Access Policy]]
 * [[FAQ]]
