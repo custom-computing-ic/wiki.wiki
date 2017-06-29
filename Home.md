@@ -3,7 +3,7 @@ Welcome to the CC User wiki. This a great place to start for all new members, vi
 Please read these pages, before using our systems, to find out about:
 
 1. [Information for new users](https://github.com/custom-computing-ic/wiki/wiki/New-Users)
-2. [Hardware resources available](https://github.com/custom-computing-ic/wiki/wiki/Axel-Cluster)
+2. [Hardware resources available](https://github.com/custom-computing-ic/wiki/wiki/Hardware)
 3. [Software resources available](https://github.com/custom-computing-ic/wiki/wiki/Software)
 3. [Development flow for Maxeler tools](https://github.com/custom-computing-ic/wiki/wiki/Maxeler-Tools)
 4. [Access policy and general rules of conduct](https://github.com/custom-computing-ic/wiki/wiki/Access-Policy)
