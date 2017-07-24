@@ -70,8 +70,8 @@ source /vol/cc/opt/maxeler/maxcompiler-2015.2/settings.sh
 # Xilinx ISE
 source /vol/cc/opt/Xilinx/13.3/ISE_DS/settings64.sh
 # Altera Quartus
-export QUARTUS_ROOTDIR="/vol/cc/opt/altera/13.0/quartus"
-export PATH=${PATH}:/vol/cc/opt/altera/13.0/quartus/bin
+export QUARTUS_ROOTDIR="/vol/cc/opt/altera/13.1/quartus"
+export PATH=${PATH}:/vol/cc/opt/altera/13.1/quartus/bin
 ```
 
 To check your setup is correct, log in to cccad1 and run MaxIDE. 
