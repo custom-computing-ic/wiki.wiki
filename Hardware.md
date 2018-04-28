@@ -16,10 +16,11 @@ The following hardware is available on our Axel Cluster.
 | maxnode2    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
 | maxstation1 | i7 870, 16GB DDR3-1600      , 500GB  , MAX3                                  |
 | maxstation2 | i7 870, 16GB DDR3-1600      , 500GB  , MAX3                                  |
-| maia01      | Dual E5-2640, 64GB DDR3-1333 , 1TB HDD RAID 1,                               |
+| maia01      | Dual E5-2640, 64GB DDR3-1333 , 1TB HDD RAID 1                               |
 | mpcx01      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
 | mpcx02      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
 | mpcx03      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
+| lima01      | Dual E5-2643, 128GB DDR4-2400 , 300GB HDD RAID 1 , MAX5                         |
 | pictor      | i7 950, 12GB DDR3-1600      , 1TB HDD       ,   GTX 580, 4X ADM-XRC-6T1      |
 
 All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
