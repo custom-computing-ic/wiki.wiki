@@ -8,13 +8,14 @@ Most of our resources are accessible to everyone working with the group but a fe
 | cccad2 - 4          | PhDs & staff | multi-threaded jobs                          |
 | maxnode1~2               | all     | test Maxeler Vectis designs                  |
 | maia01                   | all     | test Maxeler Maia designs                    |
+| lima01                   | all     | test Maxeler Max5 designs             |
 | axel0*                   | all     | test GPU designs                             |
 | maxstation1 - 2 | all     | develop and test Maxeler designs             |
 | pictor                   | all     | demos and Xilinx Virtex-6 designs |
 
 __Important__
 
-1. Don't run hardware builds on maia01, maxnode1-2. These machines are specifically allocated for test runs.
+1. Don't run hardware builds on lima01, maia01, maxnode1-2. These machines are specifically allocated for test runs.
 
 2. Don't use cccad2-3 if you are not a PhD student or staff at _Imperial College London_
 
