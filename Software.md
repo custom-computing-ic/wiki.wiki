@@ -68,3 +68,18 @@ setenv LD_LIBRARY_PATH "/vol/cc/opt/cuda/lib64":${LD_LIBRARY_PATH}
 # Intel Compiler
 source /vol/cc/opt/intel/composer_xe_2011_sp1.10.319/bin/compilervars.csh intel64
 ```
+
+## License server
+
+The license server holds our licenses for all the tools.
+
+It is currently `chicken.doc.ic.ac.uk`.
+
+It tends to go down every once in a while...
+
+To use the license, put the following line in .bashrc.
+
+```
+export XILINXD_LICENSE_FILE=chicken.doc.ic.ac.uk
+```
+
