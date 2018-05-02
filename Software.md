@@ -80,6 +80,6 @@ It tends to go down every once in a while...
 To use the license, put the following line in .bashrc.
 
 ```
-export XILINXD_LICENSE_FILE=chicken.doc.ic.ac.uk
+export XILINXD_LICENSE_FILE=27000@chicken.doc.ic.ac.uk
 ```
 
