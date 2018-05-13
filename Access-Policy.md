@@ -8,7 +8,7 @@ Most of our resources are accessible to everyone working with the group but a fe
 | cccad2 - 4          | PhDs & staff | multi-threaded jobs                          |
 | maxnode1~2               | all     | test Maxeler Vectis designs                  |
 | maia01                   | all     | test Maxeler Maia designs                    |
-| lima01                   | all     | test Maxeler Max5 designs             |
+| lima01                   | all     | test Maxeler Lima designs             |
 | axel0*                   | all     | test GPU designs                             |
 | maxstation1 - 2 | all     | develop and test Maxeler designs             |
 | pictor                   | all     | demos and Xilinx Virtex-6 designs |
