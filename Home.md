@@ -10,3 +10,5 @@ Please read these pages, before using our systems, to find out about:
 5. [Frequently Asked Questions](https://github.com/custom-computing-ic/wiki/wiki/FAQ)
 
 Please read carefully and observe our [access policy and rules of conduct](https://github.com/custom-computing-ic/wiki/wiki/Access-Policy) at all times. __Any deviation may result in immediate job termination and provisional or permanent access ban__.
+
+Any contacts made to the system administrator of our group must also be carbon copied to the Group Professor. Otherwise, the request will not be responded.
