@@ -35,4 +35,4 @@ The following partitions are shared between our cluster.
 | cccad3      | /dev/mapper/vg_cccad3_scratch-scratch (RAID0)    | /scratch          |
 | cccad4      | /dev/mapper/vg_cccad4-lv_home                    | /scratch2         |
 
-All these partitions are available to use. Please note some machines do not have data replications and you need to back up your own data.
+All these partitions are available to use. Please note some paritions do not have data replications and you need to back up your own data.
