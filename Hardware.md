@@ -1,6 +1,6 @@
 Please check our [[Access Policy]] to these machines - we reserve the right to kill any jobs which do not respect this.
 
-The following hardware is available on our Axel Cluster. 
+The following hardware is available on our cluster. 
 
 | __Node__    | __Hardware__                                                                 |
 |-------------|------------------------------------------------------------------------------|
