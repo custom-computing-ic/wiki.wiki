@@ -1,5 +1,6 @@
 Please check our [[Access Policy]] to these machines - we reserve the right to kill any jobs which do not respect this.
 
+### Server Nodes
 The following hardware is available on our cluster. 
 
 | __Node__    | __Hardware__                                                                 |
@@ -25,7 +26,7 @@ The following hardware is available on our cluster.
 
 All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
 
-
+### Shared Partitions
 The following partitions are shared between our cluster. 
 
 | __Server__  | __Host Mount (Server)__         |__Mount Point (Client)__    |__Size__  |
