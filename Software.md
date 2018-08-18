@@ -2,12 +2,11 @@ All nodes run 64-bit operating systems:
 
 | Node     | OS         | MaxelerOS |
 |----------|------------|-----------|
-| axel06   | Centos 6.4 | N/A
-| axel07   | Ubuntu 14.04| N/A |
-| axel01 - 02, 04   | Centos 6.3 | N/A|
+| cccad1 - 3   | Centos 6.3 | N/A |
+| cccad4   | Centos 6.8 | N/A |
+| cccad5   | Centos 7.0 | N/A |
 | maxnode1 | Centos 5.5 | 2012.1 |
 | maxnode2 | Centos 6.3 | 2013.2.2 |
-| cccad1 - 3   | Centos 6.3 | N/A |
 | maia01 | Centos 6.4 | 2015.2 |
 | lima01 | Centos 7.0 | 2017.2 |
 
@@ -26,11 +25,6 @@ A simple way to check the GPU status is to use the NVIDIA system management inte
 ```
 nvidia-smi -a
 ```
-
-### Additionally installed on all machines
-
-1. Boost 1.57.0 (/opt/boost/boost-1.57.0/)
-2. gcc 4.9.2 (/opt/gcc-4.9.2/)
 
 ### Additionally installed on cccad3
 
