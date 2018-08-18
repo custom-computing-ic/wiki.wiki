@@ -28,7 +28,7 @@ For CC group members, extra storage is available:
 
 ### Linux Servers
    
-You should have access to any of our public servers from within the departmental network - see. For example
+You should have access to any of our public servers from within the departmental network. For example
 
 ```
 ssh shell4.doc.ic.ac.uk
