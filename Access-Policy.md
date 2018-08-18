@@ -4,8 +4,8 @@ Most of our resources are accessible to everyone working with the group but a fe
 | __Node__                 | __Access__        | __Usage__                                    |
 |--------------------------|-------------------|----------------------------------------------|
 |                          |                   |                                              |
-| cccad1                   | all     | multi-threaded jobs                          |
-| cccad2 - 5          | PhDs & staff | multi-threaded jobs                          |
+| cccad1 - 2                  | all     | multi-threaded jobs                          |
+| cccad3 - 5          | PhDs & staff | multi-threaded jobs                          |
 | maxnode1~2               | all     | test Maxeler Vectis designs                  |
 | maia01                   | all     | test Maxeler Maia designs                    |
 | lima01                   | all     | test Maxeler Lima designs             |
@@ -17,7 +17,7 @@ __Important__
 
 1. Don't run hardware builds on lima01, maia01, maxnode1-2. These machines are specifically allocated for test runs.
 
-2. Don't use cccad2-3 if you are not a PhD student or staff at _Imperial College London_
+2. Don't use cccad3-5 if you are not a PhD student or staff at _Imperial College London_
 
 3. Limit the number of hardware build processes you run to at most 2 per machine. Each cost table counts as a separate build process. This is necessary because hardware build require a large amount of RAM, up to 24GB per process. If you require more resources, please discuss with the system administrator beforehand.
 
