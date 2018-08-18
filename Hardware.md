@@ -25,6 +25,7 @@ The following hardware is available on our cluster.
 
 All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
 
+
 The following partitions are shared between our cluster. 
 
 | __Node__    | __Partition__                                    |__Mount Point__    |
