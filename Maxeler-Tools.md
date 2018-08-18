@@ -24,7 +24,7 @@ and contributions from all users
 Maxeler virtual machine images are available in
 /vol/cc/opt/maxeler/MaxCompilerVM-*.zip. The VM is useful
 for working locally, for example while doing tutorials, but
-ultimately we recommend to use the Axel Cluster as early as possible
+ultimately we recommend to use the CC Cluster as early as possible
 to prevent issues arising late in the process due to environment mismatch.
 
 Copy, extract and import this with any virtual machine
@@ -33,9 +33,9 @@ software (e.g. VMWare Player or Oracle VirtualBox).
 The image contains all the required setup for simulation builds and runs,
 but for hardware builds you will have to use the cccad servers.
 
-## Environment Setup on Axel Cluster
+## Environment Setup on CC Cluster
 
-To use the tools for simulation on the Axel Cluster and, eventually,
+To use the tools for simulation on the CC Cluster and, eventually,
 to build your designs in hardware and run them on Maxeler devices you
 must set up your environment.
 
