@@ -1,6 +1,6 @@
 * [[Home]]
 * [[New Users]]
-  1. [Axel Cluster](https://github.com/custom-computing-ic/wiki/wiki/New-Users#axel-cluster)
+  1. [CC Cluster](https://github.com/custom-computing-ic/wiki/wiki/New-Users#cc-cluster)
   3. [Connecting](https://github.com/custom-computing-ic/wiki/wiki/New-Users#connecting)
   4. [Environment Setup](https://github.com/custom-computing-ic/wiki/wiki/New-Users#setting-up-your-environment)
 * [Hardware Resources](https://github.com/custom-computing-ic/wiki/wiki/Hardware)
