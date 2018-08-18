@@ -28,12 +28,12 @@ All nodes are supported by UPS (Uninterrupted Power Supply) and connected throug
 
 The following partitions are shared between our cluster. 
 
-| __Node__    | __Partition__                                    |__Host Mount__     |__Size__  |
-|-------------|--------------------------------------------------|-------------------|----------|
-| cccad1      | /dev/mapper/cclvm-data                           | /data             | 450GB    |
-| cccad3      | /dev/mapper/vg_cccad3-lv_home (RAID6)            | /home             | 2.7TB    |
-| cccad3      | /dev/mapper/vg_cccad3_scratch-scratch (RAID0)    | /scratch          | 2.7TB    |
-| cccad4      | /dev/mapper/vg_cccad4-lv_home                    | /scratch2         | 3.6TB    |
-| ccnas       | /dev/md0                                         | /share/MD0_DATA   | 1.8TB    |
+| __Server__  | __Host Mount (Server)__         |__Mount Point (Client)__    |__Size__  |
+|-------------|---------------------------------|----------------------------|----------|
+| cccad1      | /data                           | /mnt/data/cccad1           | 450GB    |
+| cccad3      | /home (RAID6)                   | /mnt/data/cccad3           | 2.7TB    |
+| cccad3      | /scratch (RAID0)                | /mnt/data/scratch          | 2.7TB    |
+| cccad4      | /scratch4                       | /mnt/data/scratch2         | 3.6TB    |
+| ccnas       | /share/MD0_DATA                 | /mnt/ccnas                 | 1.8TB    |
 
 All these partitions are available to use. Please note some partitions do not have data replications and you need to back up your own data.
