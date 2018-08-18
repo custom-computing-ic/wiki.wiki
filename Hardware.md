@@ -24,3 +24,14 @@ The following hardware is available on our cluster.
 | pictor      | i7 950, 12GB DDR3-1600      , 1TB HDD       ,   GTX 580, 4X ADM-XRC-6T1      |
 
 All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
+
+The following partitions are shared between our cluster. 
+
+| __Node__    | __Partition__                                    |__Mount Point__    |
+|-------------|--------------------------------------------------|-------------------|
+| cccad1      | /dev/mapper/cclvm-data                           | /data             |
+| cccad3      | /dev/mapper/vg_cccad3-lv_home (RAID6)            | /home             |
+| cccad3      | /dev/mapper/vg_cccad3_scratch-scratch (RAID0)    | /scratch          |
+| cccad4      | /dev/mapper/vg_cccad4-lv_home                    | /scratch2         |
+
+All these partitions are available to use. Please note some machines do not have data replications and you need to back up your own data.
