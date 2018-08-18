@@ -1,12 +1,12 @@
 To use CC systems and tools, you need to set up your environment and licenses for the tools.
 
-## Axel Cluster
+## CC Cluster
 
 Members of the Custom Computing Group have exclusive access to the
-Axel Cluster. Once a DoC account is created, please contact your supervisor
-or CC Admin to enable access to the Axel Cluster.
+CC Cluster. Once a DoC account is created, please contact your supervisor
+or administrator to enable access to the CC Cluster.
 
-The Axel Cluster consists of several high performance servers, including traditional 
+The CC Cluster consists of several high performance servers, including traditional 
 CPU servers and machines with GPUs and FPGAs. You can find details on the [[Software]] and [[Hardware]] pages.
 The machines have access to several shared, networked storage areas, described below, as well as fast local storage. 
 
