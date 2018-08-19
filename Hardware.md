@@ -33,8 +33,8 @@ The following partitions are shared between our cluster.
 |-------------|---------------------------------|----------------------------|----------|
 | cccad1      | /data                           | /mnt/data/cccad1           | 450GB    |
 | cccad3      | /home (RAID6)                   | /mnt/data/cccad3           | 2.7TB    |
-| cccad3      | /scratch (RAID0)                | /mnt/data/scratch          | 2.7TB    |
-| cccad4      | /scratch4                       | /mnt/data/scratch2         | 3.6TB    |
+| cccad3      | /scratch (RAID0)                | /mnt/data/cccad3_scratch   | 2.7TB    |
+| cccad4      | /home                           | /mnt/data/cccad4           | 3.6TB    |
 | ccnas       | /share/MD0_DATA  (RAID0)        | /mnt/ccnas                 | 1.8TB    |
 
 All these partitions are available to use. Please note some partitions do not have data replications and you need to back up your own data.
