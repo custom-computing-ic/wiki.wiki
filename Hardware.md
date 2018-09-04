@@ -37,5 +37,9 @@ The following partitions are shared between our cluster.
 | cccad3      | /scratch (RAID0)                | /mnt/data/cccad3_scratch   | 2.7TB    |
 | cccad4      | /home                           | /mnt/data/cccad4           | 3.6TB    |
 | ccnas       | /share/MD0_DATA  (RAID0)        | /mnt/ccnas                 | 1.8TB    |
+| ccnas2      | /export/vol/bdp  (RAID6)        | /mnt/ccnas2/bdp            | 40TB     |
+| ccnas2      | /export/vol/tdp  (RAID6)        | /mnt/ccnas2/tdp            | 25TB     |
 
-All these partitions are available to use. Please note some partitions do not have data replications and you need to back up your own data.
+All these partitions are available to use. Please note some partitions do not have data replications and you need to back up your own data. 
+
+Also, tdp on ccnas2 only stores data temporary. The parition is cleared every 3 months.
