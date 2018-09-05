@@ -12,7 +12,8 @@ The following hardware is available on our cluster.
 | cccad4      | E5-2620 v3, 192GB 2133MT/s DDR4, 4TB HDD                                     |
 | cccad5      | Dual Gold 6154, 768GB 2666MT/s DDR4, 128GB SSD RAID1                         |
 | __GPU Node__ || 
-| ccgpu1      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, Tesla C1060 x2                    |
+| ccgpu1      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, Tesla C1060 x2                    | 
+| ccgpu2      | Dual Silver 4110, 192 2666MT/s DDR4, 3.5TB HDD RAID10, GTX 1080 Ti x4                    |
 | ~~axel01~02~~   | ~~Dual E5420, 16GB DDR2-1066, 250GB, GTX 480, 6X ADM-XRC-5T2~~                   |
 | ~~axel04~~      | ~~i7 950                  , 12GB DDR3-1600      , 1TB HDD       ,  Tesla C2070~~ |
 | ~~axel06~~      | ~~i7 950                  , 12GB DDR3-1600      , 1TB HDD       ,   GTX 580~~    |
