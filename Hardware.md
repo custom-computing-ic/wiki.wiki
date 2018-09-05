@@ -5,7 +5,7 @@ The following hardware is available on our cluster.
 
 | __Node__    | __Hardware__                                                                 |
 |-------------|------------------------------------------------------------------------------|
-| __Computing Node__ ||                                     
+| __Compute Node__ ||                                     
 | cccad1      | Dual X5650, 120GB DDR3-1333 , 1.1TB HDD                                      |
 | cccad2      | Dual X5650, 96GB DDR3-1333 , 1.6TB HDD RAID10,                               |
 | cccad3      | Dual E5-2650, 256GB DDR3-1600 , 2.7TB HDD RAID6 + 3TB RAID0                  |
