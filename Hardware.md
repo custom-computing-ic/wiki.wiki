@@ -14,10 +14,6 @@ The following hardware is available on our cluster.
 | __GPU Node__ || 
 | ccgpu1      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, Tesla C1060 x2                    | 
 | ccgpu2      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, GTX 1080 Ti x4, Titan X, Titan Xp       |
-| ~~axel01~02~~   | ~~Dual E5420, 16GB DDR2-1066, 250GB, GTX 480, 6X ADM-XRC-5T2~~                   |
-| ~~axel04~~      | ~~i7 950                  , 12GB DDR3-1600      , 1TB HDD       ,  Tesla C2070~~ |
-| ~~axel06~~      | ~~i7 950                  , 12GB DDR3-1600      , 1TB HDD       ,   GTX 580~~    |
-| ~~axel07~~      | ~~i7 950  , 24GB DDR3-1600      , 1TB HDD       ,   GTX 580,~~                   |
 | __FPGA Node__ || 
 | maxnode1    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
 | maxnode2    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
@@ -28,7 +24,6 @@ The following hardware is available on our cluster.
 | mpcx02      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
 | mpcx03      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
 | lima01      | Dual E5-2643, 128GB DDR4-2400 , 300GB HDD RAID 1 , MAX5                         |
-| ~~pictor~~      | ~~i7 950, 12GB DDR3-1600      , 1TB HDD       ,   GTX 580, 4X ADM-XRC-6T1~~      |
 
 All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
 
