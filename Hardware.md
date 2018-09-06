@@ -42,4 +42,4 @@ The following partitions are shared between our cluster.
 
 All these partitions are available to use. Please note some partitions do not have data replications and you need to back up your own data. 
 
-Also, tdp on ccnas2 only provides temporary storage. Any data on that partition is cleared every 3 months.
+Also, tdp on ccnas2 only provides temporary storage. If your file is not access for 3 months, it will be deleted automatically.
