@@ -21,8 +21,9 @@ On all nodes you should have access to:
  2. /vol/cc - our group's shared directory, used for tools
 
 For CC group members, extra storage is available:
- 1. /mnt/ccnas2/bdp/<username> - RAID 6, no backup
- 2. /mnt/data/cccad3/<username> - RAID 6, no backup
+ 1. /mnt/ccnas2/bdp/<username> - RAID 6, no backup, 3TB is allocated to each user
+ 2. /mnt/ccnas2/tdp/<username> - RAID 6, no backup, 25TB, data unaccessed for 90 days will be deleted
+
 
 ## Connecting
 
