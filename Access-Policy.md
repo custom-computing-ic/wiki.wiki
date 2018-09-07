@@ -13,6 +13,7 @@ Most of our resources are accessible to everyone working with the group but a fe
 | maxstation1 - 2 | all     | develop and test Maxeler designs             |
 | ccgpu1                    | all               | GPU workload | 
 | ccgpu2                    | PhDs & staff      | GPU workload |
+
 __Important__
 
 1. Don't run hardware builds on lima01, maia01, maxnode1-2. These machines are specifically allocated for test runs.
