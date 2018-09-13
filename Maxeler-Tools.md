@@ -104,28 +104,22 @@ connection between your client and the build machine, it may not be
 very reliable: the build process can last anywhere between 1 hour to a few days,
 and maintaining a permanent connection throughout is somewhat unlikely.
 
-### Using VNC
+### Using X2Go
 
-You can create a virtual, local display on the remote server to which the Altera backend can connect. This is reliable, since everything runs locally on the build machine.
+You can create a virtual, local display on the remote server to which the Maxeler backend can run on. This is reliable, since everything runs locally on the build machine.
 
-You start a VNC server with:
+You need to first download X2Go client on your local machine:
+https://wiki.x2go.org
 
-```
-[user@cccad1 ~]$ vncserver :<port>
+After the installation, you have to create a local profile with the following steps:
+1. Click `Session` -> `New session`.
+2. Put the hostname of the remote server that you want to connect to, such as `cccad2.doc.ic.ac.uk` as `Host`.
+3. Put your userID as `Login`.
+4. Select `XFCE` as `Session type`
+5. Click `OK`.
 
-New 'cccad1.doc.ic.ac.uk:<port> (user)' desktop is cccad1.doc.ic.ac.uk:<port>
+Then you can connect to the remote machine by doubling the profile. It should prompt for your CC group password.	 
 
-Creating default startup script /homes/user/.vnc/xstartup
-Starting applications specified in /homes/user/.vnc/xstartup
-Log file is /homes/user/.vnc/cccad1.doc.ic.ac.uk:<port>.log
-```
-__Note! Replace <port> with a currently unused port number (you will get errors if the port number is already in use).__
-
-Then, set the DISPLAY environment variable to tell applications which display to connect to and then run the build as usual:
-
-```
-[user@cccad1 ~]$ export DISPLAY=cccad1.doc.ic.ac.uk:<port>
-[user@cccad1 /path/to/maxeler/project]$ make 
 ```
 
 ### Using Screen
