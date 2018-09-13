@@ -115,12 +115,12 @@ After the installation, you have to create a local profile with the following st
 1. Click `Session` -> `New session`.
 2. Put the hostname of the remote server that you want to connect to, such as `cccad2.doc.ic.ac.uk` as `Host`.
 3. Put your userID as `Login`.
-4. Select `XFCE` as `Session type`
+4. Select `XFCE` as `Session type`.
 5. Click `OK`.
 
 Then you can connect to the remote machine by doubling the profile. It should prompt for your CC group password.	 
 
-```
+
 
 ### Using Screen
 
