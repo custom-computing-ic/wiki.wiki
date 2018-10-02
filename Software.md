@@ -2,13 +2,12 @@ All nodes run 64-bit operating systems:
 
 | Node     | OS         | MaxelerOS/ CUDA |
 |----------|------------|-----------|
-| cccad1 - 3   | Centos 6.3 | N/A |
-| cccad4   | Centos 6.8 | N/A |
+| cccad1 - 4   | Centos 6.10 | N/A |
 | cccad5   | Centos 7.0 | N/A |
 | ccgpu1   | Centos 7.0 | CUDA 6.5 |
 | ccgpu2   | Ubuntu 16.04 | CUDA 9.0 |
 | maxnode1 | Centos 5.5 | 2012.1 |
-| maxnode2 | Centos 6.3 | 2013.2.2 |
+| maxnode2 | Centos 6.6 | 2015.2 |
 | maxstation1 | Centos 6.8 | 2015.2 |
 | maxstation2 | Centos 6.10 | 2015.2 |
 | maia01 | Centos 6.4 | 2015.2 |
