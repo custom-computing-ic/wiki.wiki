@@ -65,6 +65,26 @@ __Note__:
   1. the domain is "WIN" (alternatively, prefix your username with "WIN\<USERNAME>")
   2. AFAIK this ts server is only accessible within IC, so you have to go through shell
 
+### Using X2Go
+
+You can create a virtual, local display on the remote server to which your software can run on. This is reliable, since everything runs locally on the build machine.
+
+You need to first download X2Go client on your local machine:
+https://wiki.x2go.org
+
+The package is available on Windows, Linux and Mac.
+
+After the installation, you have to create a local profile with the following steps:
+1. Click `Session` -> `New session`.
+2. Put the hostname of the remote server that you want to connect to, such as `cccad2.doc.ic.ac.uk` as `Host`.
+3. Put your userID as `Login`.
+4. Select `XFCE` as `Session type`.
+5. Click `OK`.
+
+Then you can connect to the remote machine by doubling the profile. It should prompt for your CC group passwor
+
+Note that this connection only works if you are in the College network.
+
 ## Setting Up Your Environment
 
 Your environment setup depends on the tools you plan to use.
