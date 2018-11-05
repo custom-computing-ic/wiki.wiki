@@ -11,7 +11,7 @@ It is important to follow the instructions if you want to claim your expenses.
 
 ## Claimable conference expenses
 
-Please visit [Expenses Policy from Imperial College](https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/finance/internal/Imperial-College-Expenses-Policy-2017-Edition-Summary.pdf) to understand expenditure thresholds.
+Please visit [Expenses Policy from Imperial College](https://www.imperial.ac.uk/media/imperial-college/administration-and-support-services/finance/internal/Imperial-College-Expenses-Policy-2017-Edition-Summary.pdf) to understand the expenditure thresholds.
 
 ### Travel
 - Air travel should be economy class only
