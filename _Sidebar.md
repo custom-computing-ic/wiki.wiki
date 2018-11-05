@@ -11,7 +11,5 @@
   3. [Environment Setup](https://github.com/custom-computing-ic/wiki/wiki/Maxeler-Tools#environment-setup-on-axel-cluster)
   4. [Building Maia Designs](https://github.com/custom-computing-ic/wiki/wiki/Maxeler-Tools#building-maia-designs)
 * [[Access Policy]]
-* [[
-EditNew Page
-]]
+* [[Reimbrusement Process]]
 * [[FAQ]]
