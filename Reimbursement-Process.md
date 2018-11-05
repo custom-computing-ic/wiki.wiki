@@ -7,7 +7,7 @@ It is important to follow the instructions if you want to claim your expenses.
 
 3. If you are claiming your expenses from Professor Luk, submit your **completed claim form** and your **receipts** to him so that he can start processing your reimbursement. Otherwise, submit them to the Finance Officer in room 436 Huxley. This has to be done **within two weeks** after you came back from the conference.
 
-**Note**: If you are visitors from other countries and you don't have a UK bank account, Imperial College can reimburse your expenses via International Bank Transfer. Make sure your local bank can a SWIFT or IBAN number.
+**Note**: If you are visitors from other countries and you don't have a UK bank account, Imperial College can reimburse your expenses via International Bank Transfer. Make sure your local bank can provide a SWIFT or IBAN number.
 
 ## Claimable conference expenses
 
