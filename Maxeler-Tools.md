@@ -50,9 +50,9 @@ to update to the required tool versions_.
 setenv LM_LICENSE_FILE 27000@chicken
 setenv XILINXD_LICENSE_FILE 27000@chicken
 # Maxcompiler
-source /vol/cc/opt/maxeler/maxcompiler-2015.2/settings.csh
-# Xilinx ISE
-source /vol/cc/opt/Xilinx/13.3/ISE_DS/settings64.csh
+source /vol/cc/opt/maxeler/maxcompiler-2018.2/settings.sh
+# Xilinx Vivado
+source /vol/cc/opt/Xilinx/2017.4/Vivado/2017.4/settings64.sh
 # Altera Quartus
 setenv QUARTUS_ROOTDIR "/vol/cc/opt/altera/13.1/quartus"
 setenv PATH ${PATH}:/vol/cc/opt/altera/13.1/quartus/bin
