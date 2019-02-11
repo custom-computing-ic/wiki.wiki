@@ -84,8 +84,9 @@ the maxcompiler manual for instructions on how to do this. For example:
 
 ```
 ssh -X shell4.doc.ic.ac.uk  # only necessary if running from outside the College network
-ssh -X cccad1
-maxide
+ssh -X cccad5
+cd /vol/cc/opt/maxeler/maxide-2.0-2018.2.1/maxide
+./maxide
 ```
 
 ## Building Maia designs
