@@ -13,6 +13,7 @@ The following hardware is available on our cluster.
 | cccad5      | Dual Gold 6154, 768GB 2666MT/s DDR4, 128GB SSD RAID1                         |
 | __GPU Node__ || 
 | ccgpu1      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, GTX 1080 Ti                    | 
+| ccgpu2      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1                    | 
 | ccgpu3      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, 500GB SSD RAID1, GTX 1080 Ti x4, Titan X, Titan Xp       |
 | __FPGA Node__ || 
 | maxnode1    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
