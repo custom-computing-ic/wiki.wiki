@@ -13,12 +13,12 @@ The following hardware is available on our cluster.
 | cccad5      | Dual Gold 6154, 768GB 2666MT/s DDR4, 128GB SSD RAID1                         |
 | __GPU Node__ || 
 | ccgpu1      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, GTX 1080 Ti                    | 
-| ccgpu2      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, 500GB SSD RAID1, GTX 1080 Ti x4, Titan X, Titan Xp       |
+| ccgpu3      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, 500GB SSD RAID1, GTX 1080 Ti x4, Titan X, Titan Xp       |
 | __FPGA Node__ || 
 | maxnode1    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
 | maxnode2    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
-| maxstation1 | i7 870, 16GB DDR3-1600      , 500GB  , MAX3                                  |
-| maxstation2 | i7 870, 16GB DDR3-1600      , 500GB  , MAX3                                  |
+| maxstation1 | i7 870, 16GB DDR3-1600      , 500GB HDD , MAX3                                  |
+| maxstation2 | i7 870, 16GB DDR3-1600      , 512GB SSD  , MAX3                                  |
 | maia01      | Dual E5-2640, 64GB DDR3-1333 , 1TB HDD RAID 1                               |
 | mpcx01      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
 | mpcx02      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
