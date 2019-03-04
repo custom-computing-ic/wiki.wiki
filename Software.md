@@ -4,9 +4,9 @@ All nodes run 64-bit operating systems:
 |----------|------------|-----------|
 | cccad1 - 4   | Centos 6.10 | N/A |
 | cccad5   | Centos 7.0 | N/A |
-| ccgpu1   | Centos 7.0 | CUDA 6.5 |
-| ccgpu2   | Centos 7.0 | CUDA 6.5 |
-| ccgpu3   | Ubuntu 16.04 | CUDA 9.0 |
+| ccgpu1   | Centos 7.0 | CUDA 10.0 |
+| ccgpu2   | Centos 7.0 | CUDA 10.1 |
+| ccgpu3   | Ubuntu 16.04 | CUDA 10.1 |
 | maxnode1 | Centos 5.5 | 2012.1 |
 | maxnode2 | Centos 6.6 | 2015.2 |
 | maxstation1 | Centos 6.8 | 2015.2 |
