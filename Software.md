@@ -22,7 +22,8 @@ The following software is installed in /vol/cc/opt :
  4. ModelTech ModelSim SE 6.6a
  5. NVIDIA CUDA SDK 5
  6. SystemC 2.3.0
- 7. Xilinx ISE System Edition (with Vivado) 13.3/14.2
+ 7. Xilinx ISE System Edition
+ 8. Xilinx Vivado Design Suite
 
 A simple way to check the GPU status is to use the NVIDIA system management interface:
 
@@ -80,4 +81,3 @@ To use the license, put the following line in .bashrc.
 ```
 export XILINXD_LICENSE_FILE=27000@chicken.doc.ic.ac.uk
 ```
-
