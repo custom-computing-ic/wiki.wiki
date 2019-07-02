@@ -41,6 +41,8 @@ The following partitions are shared between our cluster.
 | ccnas2      | /export/vol/bdp  (RAID6)        | /mnt/ccnas2/bdp            | 40TB     |
 | ccnas2      | /export/vol/tdp  (RAID6)        | /mnt/ccnas2/tdp            | 25TB     |
 
-All these partitions are available to use. Please note the above partitions (except /mnt/ccnas2/bdp) do not have data replications and you need to back up your own data. 
+All these partitions are available to use. 
+
+Please note the above partitions (except /mnt/ccnas2/bdp) do not have data replications and you need to back up your own data. 
 
 __Also, `tdp` on ccnas2 only provides temporary storage. If your file is not accessed for 90 days, it will be deleted automatically.__
