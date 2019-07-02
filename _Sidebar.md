@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Quick Start Guide for New Users]]
+* [[Quick Start Guide]]
   1. [CC Cluster](https://github.com/custom-computing-ic/wiki/wiki/New-Users#cc-cluster)
   3. [Connecting](https://github.com/custom-computing-ic/wiki/wiki/New-Users#connecting)
   4. [Environment Setup](https://github.com/custom-computing-ic/wiki/wiki/New-Users#setting-up-your-environment)
