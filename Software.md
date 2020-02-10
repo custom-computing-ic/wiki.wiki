@@ -9,7 +9,7 @@ All nodes run 64-bit operating systems:
 | ccgpu3   | Ubuntu 16.04 | CUDA 10.1 |
 | maxnode1 | Centos 5.5 | 2012.1 |
 | maxnode2 | Centos 6.6 | 2015.2 |
-| maxstation1 | Centos 6.8 | 2015.2 |
+| maxstation1 | Centos 6.10 | 2015.2 |
 | maxstation2 | Centos 6.10 | 2015.2 |
 | maia01 | Centos 6.4 | 2015.2 |
 | lima01 | Centos 7.0 | 2017.2 |
