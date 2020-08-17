@@ -16,9 +16,7 @@ The following hardware is available on our cluster.
 | ccgpu2      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, GTX 1080 Ti                    | 
 | ccgpu3      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, 500GB SSD RAID1, GTX 1080 Ti x3, RTX 2080 Ti, Titan X, Titan Xp       |
 | __FPGA Node__ || 
-| maxnode1    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
-| maxnode2    | Dual X5650, 48GB DDR3-1600 , 1TB HDD    , 4X MAX3                            |
-| maxstation1 | i7 870, 16GB DDR3-1600      , 500GB HDD , MAX3                                  |
+| maxstation1 | i7 870, 16GB DDR3-1600      , 512GB SSD, MAX3                                  |
 | maxstation2 | i7 870, 16GB DDR3-1600      , 512GB SSD  , MAX3                                  |
 | maia01      | Dual E5-2640, 64GB DDR3-1333 , 1TB HDD RAID 1                               |
 | mpcx01      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
