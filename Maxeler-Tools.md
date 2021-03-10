@@ -52,9 +52,9 @@ setenv XILINXD_LICENSE_FILE 27000@chicken
 # Ant Home
 export ANT_HOME=/usr/share/ant
 # Maxcompiler
-source /vol/cc/opt/maxeler/maxcompiler-2018.2/settings.sh
+source /vol/cc/opt/maxeler/maxcompiler-2020.2/settings.sh
 # Xilinx Vivado
-source /vol/cc/opt/Xilinx/2017.4/Vivado/2017.4/settings64.sh
+source /vol/cc/opt/Xilinx/2017.4/Vivado/2018.3/settings64.sh
 # Altera Quartus
 setenv QUARTUS_ROOTDIR "/vol/cc/opt/altera/13.1/quartus"
 setenv PATH ${PATH}:/vol/cc/opt/altera/13.1/quartus/bin
