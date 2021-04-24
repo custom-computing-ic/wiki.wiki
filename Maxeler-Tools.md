@@ -64,18 +64,27 @@ If you use bash, add the following lines to ~/.bashrc. _Make sure
 to update to the required tool versions_.
 
 ```
+# MaxCompiler Version
+export MAXCOMPILER_VERSION="2020.2"
 # Licence server
+export VIVADO_VERSION="2018.3"
 export LM_LICENSE_FILE=27000@chicken
 export XILINXD_LICENSE_FILE=27000@chicken
 # Ant Home
 export ANT_HOME=/usr/share/ant
 # Maxcompiler
-source /vol/cc/opt/maxeler/maxcompiler-2018.2/settings.sh
+source /vol/cc/opt/maxeler/maxcompiler-$MAXCOMPILER_VERSION/settings.sh
 # Xilinx Vivado
-source /vol/cc/opt/Xilinx/2017.4/Vivado/2017.4/settings64.sh
+source /vol/cc/opt/Xilinx/$VIVADO_VERSION/Vivado/$VIVADO_VERSION/settings64.sh
 # Altera Quartus
 export QUARTUS_ROOTDIR="/vol/cc/opt/altera/13.1/quartus"
 export PATH=${PATH}:/vol/cc/opt/altera/13.1/quartus/bin
+# JAVA_HOME
+export JAVA_HOME=$(readlink -f /usr/bin/javac | sed "s:/bin/javac::")
+# maxIDE2
+alias maxide2="/vol/cc/opt/maxeler/maxide-2.0-$MAXCOMPILER_VERSION/maxide2"
+# MaxPower
+export MAXPOWERDIR=/vol/cc/opt/maxeler/MaxPower-$MAXCOMPILER_VERSION
 ```
 
 To check your setup is correct, log in to cccad1 and run MaxIDE. 
@@ -83,10 +92,9 @@ Import one of the tutorials and run it in simulation - check
 the maxcompiler manual for instructions on how to do this. For example:
 
 ```
-ssh -X shell4.doc.ic.ac.uk  # only necessary if running from outside the College network
-ssh -X cccad2
-cd /vol/cc/opt/maxeler/maxide-2.0-2018.2.1/maxide
-./maxide
+ssh -Y shell4.doc.ic.ac.uk  # only necessary if running from outside the College network
+ssh -Y cccad2
+maxide2
 ```
 
 ## Building Maia designs
