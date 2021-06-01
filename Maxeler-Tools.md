@@ -52,9 +52,9 @@ setenv XILINXD_LICENSE_FILE 27000@chicken
 # Ant Home
 export ANT_HOME=/usr/share/ant
 # Maxcompiler
-source /vol/cc/opt/maxeler/maxcompiler-2020.2/settings.sh
+source /vol/cc/opt/maxeler/maxcompiler-2021.1/settings.sh
 # Xilinx Vivado
-source /vol/cc/opt/Xilinx/2018.3/Vivado/2018.3/settings64.sh
+source /vol/cc/opt/Xilinx/2019.2/Vivado/2019.2/settings64.sh
 # Altera Quartus
 setenv QUARTUS_ROOTDIR "/vol/cc/opt/altera/13.1/quartus"
 setenv PATH ${PATH}:/vol/cc/opt/altera/13.1/quartus/bin
@@ -65,9 +65,9 @@ to update to the required tool versions_.
 
 ```
 # MaxCompiler Version
-export MAXCOMPILER_VERSION="2020.2"
+export MAXCOMPILER_VERSION="2021.1"
 # Licence server
-export VIVADO_VERSION="2018.3"
+export VIVADO_VERSION="2019.2"
 export LM_LICENSE_FILE=27000@chicken
 export XILINXD_LICENSE_FILE=27000@chicken
 # Ant Home
