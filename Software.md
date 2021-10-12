@@ -22,8 +22,11 @@ The following software is installed in /vol/cc/opt :
  4. ModelTech ModelSim SE 6.6a
  5. NVIDIA CUDA SDK 5
  6. SystemC 2.3.0
- 7. Xilinx ISE System Edition
- 8. Xilinx Vivado Design Suite
+ 7. Xilinx Vivado Design Suite, up to 2019.02
+ 8. Intel Quartus
+
+The following software is installed in /mnt/ccnas2/bdp/opt/
+ 1. Xilinx Vitis 2020.02
 
 A simple way to check the GPU status is to use the NVIDIA system management interface:
 
