@@ -27,6 +27,8 @@ The following software is installed in /vol/cc/opt :
 
 The following software is installed in /mnt/ccnas2/bdp/opt/
  1. Xilinx Vitis 2020.02
+ 1. Xilinx Vitis 2021.01
+ 1. Xilinx Vitis 2021.02
 
 A simple way to check the GPU status is to use the NVIDIA system management interface:
 
