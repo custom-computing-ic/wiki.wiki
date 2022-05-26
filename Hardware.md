@@ -3,26 +3,27 @@ Please check our [[Access Policy]] to these machines - we reserve the right to k
 ### Server Nodes
 The following hardware is available on our cluster. 
 
-| __Node__    | __Hardware__                                                                 |
-|-------------|------------------------------------------------------------------------------|
-| __Compute Node__ ||                                     
-| cccad1      | Dual X5650, 120GB DDR3-1333 , 1.1TB HDD                                      |
-| cccad2      | Dual X5650, 96GB DDR3-1333 , 1.6TB HDD RAID10,                               |
-| cccad3      | Dual E5-2650, 256GB DDR3-1600 , 2.7TB HDD RAID6 + 3TB RAID0                  |
-| cccad4      | E5-2620 v3, 192GB 2133MT/s DDR4, 11TB HDD RAID6                            |
-| cccad5      | Dual Gold 6154, 768GB 2666MT/s DDR4, 128GB SSD RAID1                         |
-| __GPU Node__ || 
-| ccgpu1      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, GTX 1080 Ti                    | 
-| ccgpu2      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, GTX 1080 Ti                    | 
-| ccgpu3      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, 500GB SSD RAID1, GTX 1080 Ti x3, RTX 2080 Ti, Titan X, Titan Xp       |
-| __FPGA Node__ || 
-| maxstation1 | i7 870, 16GB DDR3-1600      , 512GB SSD, MAX3                                  |
-| maxstation2 | i7 870, 16GB DDR3-1600      , 512GB SSD  , MAX3                                  |
-| maia01      | Dual E5-2640, 64GB DDR3-1333 , 1TB HDD RAID 1                               |
-| mpcx01      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
-| mpcx02      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
-| mpcx03      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
-| lima01      | Dual E5-2643, 128GB DDR4-2400 , 300GB HDD RAID 1 , MAX5                         |
+| __Node__    | __Date__ | __Size__ | __Hardware__                                                                 |
+|-------------|----------|----------|------------------------------------------------------------------------------|
+| __Compute Node__ ||||                                     
+| cccad1      | 2010.    | 1U.      | Dual X5650, 120GB DDR3-1333 , 1.1TB HDD                                      |
+| cccad2      | 2011.    | 1U.      | Dual X5650, 96GB DDR3-1333 , 1.6TB HDD RAID10,                               |
+| cccad3      | 2012.    | 1U.      | Dual E5-2650, 256GB DDR3-1600 , 2.7TB HDD RAID6 + 3TB RAID0                  |
+| cccad4      | 2015.    | 2U.      | E5-2620 v3, 192GB 2133MT/s DDR4, 11TB HDD RAID6                              |
+| cccad5      | 2018.    | 2U.      | Dual Gold 6154, 768GB 2666MT/s DDR4, 128GB SSD RAID1                         |
+| __GPU Node__ |||| 
+| ccgpu1      | 2018.    | 1U.      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, GTX 1080 Ti                    | 
+| ccgpu2      | 2019.    | 1U.      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, GTX 1080 Ti                    | 
+| ccgpu3      | 2018.    | 2U.      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, 500GB SSD RAID1, GTX 1080 Ti x3, RTX 2080 Ti, Titan X, Titan Xp       |
+| ccgpu4      | 2022.    | 2U.      | AMD 32 Core 3rd Gen EPYC™ 7543 Single/Dual Socket, 512GB (Crucial 64GB 3200 MHz ECC DDR4 Server), 960GB Samsung PM9A3 2.5" U.2 Enterprise SSD/Solid State Drive, **3XS** Gigabyte NVIDIA GeForce RTX 3090 24GB TURBO Ampere x4 |
+| __FPGA Node__ |||| 
+| maxstation1 | 2005?    | N/A.     | i7 870, 16GB DDR3-1600      , 512GB SSD, MAX3                                  |
+| maxstation2 | 2005?    | N/A.     | i7 870, 16GB DDR3-1600      , 512GB SSD  , MAX3                                  |
+| maia01      | 2013.    | 1U.      | Dual E5-2640, 64GB DDR3-1333 , 1TB HDD RAID 1                               |
+| mpcx01      | 2013.    | 1U.      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
+| mpcx02      | 2013.    | 1U.      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
+| mpcx03      | 2013.    | 1U.      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
+| lima01      | 2018.    | 1U.      | Dual E5-2643, 128GB DDR4-2400 , 300GB HDD RAID 1 , MAX5                         |
 
 All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
 
