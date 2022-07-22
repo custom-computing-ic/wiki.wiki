@@ -26,7 +26,7 @@ The following hardware is available on our cluster.
 | mpcx03      | 2013.    | 1U.      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
 | lima01      | 2018.    | 1U.      | Dual E5-2643, 128GB DDR4-2400 , 300GB HDD RAID 1 , MAX5                         |
 | __Other Node__ |||| 
-| groq-ws01   | 2022.    | N/A.     | GroqChip                                                                     |
+| groq-ws01   | 2022.    | N/A.     | GroqCard, AMD Ryzen 9 3900, 128GB RAM                                                     |
 
 All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
 
