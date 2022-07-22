@@ -16,6 +16,7 @@ The following hardware is available on our cluster.
 | ccgpu2      | 2019.    | 1U.      | Dual X5690, 96GB DDR3-1333, 1TB HDD RAID1, GTX 1080 Ti                    | 
 | ccgpu3      | 2018.    | 2U.      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, 500GB SSD RAID1, GTX 1080 Ti x3, RTX 2080 Ti, Titan X, Titan Xp       |
 | ccgpu4      | 2022.    | 2U.      | AMD 32 Core 3rd Gen EPYC™ 7543 Single/Dual Socket, 512GB (Crucial 64GB 3200 MHz ECC DDR4 Server), 960GB Samsung PM9A3 2.5" U.2 Enterprise SSD/Solid State Drive, **3XS** Gigabyte NVIDIA GeForce RTX 3090 24GB TURBO Ampere x4 |
+| ccgpu5      | 2022.    | 2U.      | AMD 32 Core 3rd Gen EPYC™ 7543 Single/Dual Socket, 512GB (Crucial 64GB 3200 MHz ECC DDR4 Server), 960GB Samsung PM9A3 2.5" U.2 Enterprise SSD/Solid State Drive, **3XS** Gigabyte NVIDIA GeForce RTX 3090 24GB TURBO Ampere x4 |
 | __FPGA Node__ |||| 
 | maxstation1 | 2005?    | N/A.     | i7 870, 16GB DDR3-1600      , 512GB SSD, MAX3                                  |
 | maxstation2 | 2005?    | N/A.     | i7 870, 16GB DDR3-1600      , 512GB SSD  , MAX3                                  |
@@ -24,6 +25,8 @@ The following hardware is available on our cluster.
 | mpcx02      | 2013.    | 1U.      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
 | mpcx03      | 2013.    | 1U.      | 8 x Maxeler Maia DFEs (Stratix V FPGA, 48 GB DRAM)                           |
 | lima01      | 2018.    | 1U.      | Dual E5-2643, 128GB DDR4-2400 , 300GB HDD RAID 1 , MAX5                         |
+| __Other Node__ |||| 
+| groq-ws01   | 2022.    | N/A.     | GroqChip                                                                     |
 
 All nodes are supported by UPS (Uninterrupted Power Supply) and connected through a dedicated Gigabit Ethernet switch.
 
