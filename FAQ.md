@@ -33,3 +33,9 @@ Check:
 4. There are licenses available
 
 __Note__ It is possible that the license server goes down. If this is the case you will not see any sane output from the lmutil tools. You should contact us if this the case, so we can ask CSG to reboot the machine.
+
+#### X2GO No display window despite of successful connection?
+
+Check:
+1. Whether XQuartz is installed if you use MacOS
+2. Whether you exceed your quota of files or disk space on the jump server. Checkout this link for help https://www.imperial.ac.uk/computing/people/csg/guides/file-storage/quota/. 
