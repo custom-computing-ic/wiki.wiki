@@ -2,15 +2,13 @@ All nodes run 64-bit operating systems:
 
 | Node     | OS         | MaxelerOS/ CUDA |
 |----------|------------|-----------|
-| cccad1 - 3   | Centos 6.10 | N/A |
+| cccad1   | Centos 6.10 | N/A |
 | cccad4 - 5   | Centos 7.0 | N/A |
-| ccgpu1   | Centos 7.0 | CUDA 10.0 |
-| ccgpu2   | Centos 7.0 | CUDA 10.1 |
-| ccgpu3   | Ubuntu 16.04 | CUDA 10.1 |
-| maxnode1 | Centos 5.5 | 2012.1 |
-| maxnode2 | Centos 6.6 | 2015.2 |
-| maxstation1 | Centos 6.10 | 2015.2 |
-| maxstation2 | Centos 6.10 | 2015.2 |
+| ccgpu1   | Centos 7.9 | CUDA 10.0 |
+| ccgpu2   | Centos 7.9 | CUDA 10.1 |
+| ccgpu3   | Ubuntu 20.04 | CUDA 10.1 |
+| ccgpu4   | Ubuntu 20.04 | CUDA 11 |
+| ccgpu5   | Ubuntu 20.04 | CUDA 11 |
 | maia01 | Centos 6.4 | 2015.2 |
 | lima01 | Centos 7.0 | 2017.2 |
 
@@ -27,8 +25,9 @@ The following software is installed in /vol/cc/opt :
 
 The following software is installed in /mnt/ccnas2/bdp/opt/
  1. Xilinx Vitis 2020.02
- 1. Xilinx Vitis 2021.01
- 1. Xilinx Vitis 2021.02
+ 2. Xilinx Vitis 2021.01
+ 3. Xilinx Vitis 2021.02
+ 4. Xilinx Vitis 2022.01
 
 A simple way to check the GPU status is to use the NVIDIA system management interface:
 
