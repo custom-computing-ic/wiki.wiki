@@ -22,10 +22,12 @@ The following software is installed in /vol/cc/opt :
  8. Intel Quartus
 
 The following software is installed in /mnt/ccnas2/bdp/opt/
- 1. Xilinx Vitis 2020.02
- 2. Xilinx Vitis 2021.01
- 3. Xilinx Vitis 2021.02
- 4. Xilinx Vitis 2022.01
+ 1. Xilinx Tools (Vitis/Vivado) 2020.02
+ 2. Xilinx Tools (Vitis/Vivado) 2021.01
+ 3. Xilinx Tools (Vitis/Vivado) 2021.02
+ 4. Xilinx Tools (Vitis/Vivado) 2022.01
+ 5. Intel Tools (Quartus, oneAPI) 21.2
+ 6. Intel Tools (Quartus, oneAPI) 21.4
 
 A simple way to check the GPU status is to use the NVIDIA system management interface:
 
