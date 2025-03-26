@@ -12,7 +12,7 @@ The following hardware is available on our cluster.
 | cccad4      | 2015.    | 2U.      | E5-2620 v3, 192GB 2133MT/s DDR4, 11TB HDD RAID6                              |
 | cccad5      | 2018.    | 2U.      | Dual Gold 6154, 768GB 2666MT/s DDR4, 128GB SSD RAID1                         |
 | __GPU Nodes__ |||| 
-| ccgpu3      | 2018.    | 2U.      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, 500GB SSD RAID1, GTX 1080 Ti x3, RTX 2080 Ti, Titan X, Titan Xp       |
+| ccgpu3      | 2018.    | 2U.      | Dual Silver 4110, 192GB 2666MT/s DDR4, 3.5TB HDD RAID10, 500GB SSD RAID1, GTX 1080 Ti x2, Titan X, Titan Xp       |
 | ccgpu4      | 2022.    | 2U.      | AMD 32 Core 3rd Gen EPYC™ 7543 Single/Dual Socket, 512GB (Crucial 64GB 3200 MHz ECC DDR4 Server), 960GB Samsung PM9A3 2.5" U.2 Enterprise SSD/Solid State Drive, **3XS** Gigabyte NVIDIA GeForce RTX 3090 24GB TURBO Ampere x4 |
 | ccgpu5      | 2022.    | 2U.      | AMD 32 Core 3rd Gen EPYC™ 7543 Single/Dual Socket, 512GB (Crucial 64GB 3200 MHz ECC DDR4 Server), 960GB Samsung PM9A3 2.5" U.2 Enterprise SSD/Solid State Drive, **3XS** Gigabyte NVIDIA GeForce RTX 3090 24GB TURBO Ampere x4 |
 | __FPGA Nodes__ |||| 
