@@ -22,7 +22,7 @@ __Important__
 
 1. Don't run hardware builds on lima01, maia01, maxnode1-2. These machines are specifically allocated for test runs.
 
-2. Don't use cccad5 and ccgpu2-5 if you are not a PhD student or staff at _Imperial College London_
+2. Don't use cccad5 if you are not a PhD student or staff at _Imperial College London_
 
 3. Limit the number of used CPU cores to at most 1/2 of the total CPUs on cc machines. If you require more resources, please discuss with the system administrator beforehand. If it is still violated after warning, your process may be terminated, and your account may also be suspended.
 
